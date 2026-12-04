@@ -100,8 +100,6 @@ button { cursor: pointer; min-height: 44px; }
   padding-inline: .75rem;
 }
 footer { border-top: 1px solid var(--line); padding-block: 1rem 2rem; font-size: .85rem; color: var(--muted); }
-footer p + p { margin-top: .45rem; }
-footer a { color: inherit; }
 @media (max-width: 40rem) {
   .heading { padding-block: .65rem; }
   main { padding-top: .65rem; }
