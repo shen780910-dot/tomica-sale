@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Rabbit driving a red toy car beside a steam locomotive and a sale tag</title>
+  <defs>
+    <radialGradient id="sun" cx=".48" cy=".44" r=".72">
+      <stop stop-color="#fff4c9"/>
+      <stop offset=".63" stop-color="#ffdfa0"/>
+      <stop offset="1" stop-color="#ffc078"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#sun)" d="M0 0h512v512H0z"/>
+  <path fill="#fff8d9" opacity=".43" d="M256 306 50 0h78zm0 0L228 0h61zm0 0L391 0h77zm0 0L512 110v64zm0 0l256 6v66zm0 0L0 362v-57zm0 0L0 159V93z"/>
+  <path fill="#ffd08b" d="M0 428c145-36 348-39 512-4v88H0z"/>
+  <ellipse cx="255" cy="425" rx="189" ry="24" fill="#ec9856" opacity=".52"/>
+
+  <!-- Hand-drawn accents -->
+  <g stroke="#291d23" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fff8df" d="M324 83c2 12 5 16 17 19-12 3-15 7-17 18-3-11-7-15-18-18 11-3 15-7 18-19z"/>
+    <path fill="#ffbf49" d="M435 108c2 10 5 14 15 16-10 2-13 6-15 16-3-10-6-14-16-16 10-2 13-6 16-16z"/>
+    <path fill="none" d="m65 226 16 8m-24 15 12 3m367 125 17-7m-11 24 16-3"/>
+  </g>
+  <circle cx="284" cy="57" r="4" fill="#e48353"/>
+  <circle cx="402" cy="91" r="4" fill="#e48353"/>
+
+  <!-- The single sale marker -->
+  <g transform="rotate(-13 99 151)" stroke="#291d23" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#ffe477" d="M67 137q-3-7 4-11l25-17q5-3 10 0l26 17q5 3 5 10v53q0 7-8 7H76q-8 0-8-8z"/>
+    <path fill="#f7b94f" stroke="none" d="M125 129l8 5v54q0 4-5 4H77q-5 0-5-5v-3h43q10 0 10-10z"/>
+    <circle cx="102" cy="124" r="4" fill="#fff4cb" stroke-width="3"/>
+    <path stroke-width="5" d="m92 173 21-26"/>
+    <circle cx="91" cy="149" r="4.5" fill="#fff9e5" stroke-width="3.5"/>
+    <circle cx="113" cy="171" r="4.5" fill="#fff9e5" stroke-width="3.5"/>
+  </g>
+
+  <!-- Steam and the smaller toy locomotive -->
+  <g stroke="#291d23" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fff6df" d="M401 182c-13 1-20-7-16-16 2-5 7-7 12-7-1-10 9-16 17-12 4 2 6 6 6 10 10-2 17 5 15 12-2 8-9 11-17 9-5 5-10 7-17 4z"/>
+    <path fill="#31454d" d="M299 309h141v28q0 8-10 8H305z"/>
+    <circle cx="416" cy="343" r="23" fill="#28353c"/>
+    <circle cx="416" cy="343" r="11" fill="#ffd05e" stroke-width="5"/>
+    <path fill="#56ad91" d="M307 221q0-11 13-11h43v110h-58z"/>
+    <path fill="#fff1ae" stroke-width="6" d="M321 235h24v37h-24z"/>
+    <path fill="#246c62" d="M300 220q1-18 17-20h45q9 1 11 9l2 11z"/>
+    <path fill="#efa650" d="M392 251l2-36h-6v-14h34v14h-6l2 36z"/>
+    <path fill="#79c3a1" d="M354 247h59q31 0 31 29v39h-90z"/>
+    <path fill="#2d7972" d="M444 277v38h-30v-48q2-16 12-16 18 5 18 26z"/>
+    <path fill="none" stroke="#e2f3c6" stroke-width="6" d="M368 260h30"/>
+    <path fill="#ef7652" d="M409 309h39l8 17q2 7-5 7h-42z"/>
+  </g>
+
+  <!-- Original rabbit driver and scarf -->
+  <g stroke="#291d23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#fff1d7" d="M171 174c-16-22-32-72-18-94 8-12 22-10 31 1 14 16 22 51 25 77l17 1c0-33 5-65 20-77 12-9 26-1 28 13 4 25-12 67-25 88z"/>
+    <path fill="#f3a0a0" stroke="none" d="M172 91c9 6 20 33 24 64l-14 5c-11-20-23-57-16-68q2-4 6-1zm88 5c5 12-3 41-13 61l-11-3c2-29 10-53 18-58q4-3 6 0z"/>
+    <path fill="#fff1d7" d="M154 191c6-27 30-42 55-43 30-2 59 13 68 37 11 30-13 55-55 59-41 5-75-12-70-43z"/>
+    <path fill="#efcfaf" stroke="none" d="M157 204c11 21 41 32 71 27 22-4 38-15 46-29 1 18-18 35-52 38-33 4-61-8-65-36z"/>
+    <path fill="#ffb741" d="M173 235q42 13 83-5l7 15-10 8 25 8-12 14-30-18q-35 9-63-6z"/>
+  </g>
+  <g fill="#291d23">
+    <ellipse cx="185" cy="193" rx="5.7" ry="8.1"/>
+    <ellipse cx="226" cy="194" rx="5.7" ry="8.1"/>
+    <path d="M199 204q7-5 14 0-1 7-7 7-5 0-7-7z"/>
+  </g>
+  <path fill="none" stroke="#291d23" stroke-width="3.5" stroke-linecap="round" d="M206 209v4m-7 2q7 9 15 0"/>
+  <g fill="#f5a598">
+    <ellipse cx="174" cy="209" rx="8" ry="4.5"/>
+    <ellipse cx="242" cy="209" rx="8" ry="4.5"/>
+  </g>
+
+  <!-- Red roadster in three-quarter view -->
+  <g stroke="#291d23" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#60504d" d="M105 350h267l7 43-39 14-225-6z"/>
+    <ellipse cx="117" cy="387" rx="24" ry="35" fill="#322833"/>
+    <ellipse cx="362" cy="389" rx="28" ry="37" transform="rotate(12 362 389)" fill="#322833"/>
+    <ellipse cx="365" cy="390" rx="13" ry="20" transform="rotate(12 365 390)" fill="#fff0b9" stroke-width="5"/>
+    <path fill="#a1d9d4" d="M140 279l24-37q7-11 21-10l49 7q10 2 14 12l14 35z"/>
+    <path fill="#e7f8e9" stroke="none" d="m163 268 19-31 21 3-20 31zm31 3 20-29 9 2-20 29z"/>
+    <path fill="#ea4540" d="M75 314q7-23 26-35 14-10 35-11l111 11 40-17q16-6 37-2l43 8q25 5 33 27l10 39-4 31q-2 10-14 13l-8 2q2-29-18-31-26-3-33 43l-65 8-21-14-156-6q-22-2-23-24z"/>
+    <path fill="#b92839" stroke="none" d="M404 331l-3 32q0 8-14 12 2-29-21-30-27-3-36 44l-61 8-22-15-154-6q-20-2-21-19l181 11q22 1 40-5z"/>
+    <path fill="#ff7460" stroke="none" d="M96 290q16-19 44-17l101 11q14 2 24 10l-33 7-106-9q-18-1-30-2zm185-3 25-21q12-2 48 6l-34 8z"/>
+    <path fill="none" stroke-width="6" d="M271 295q10 20 9 59m8-58 96-16m-35 21 14-3"/>
+    <path fill="#fff1c9" d="M108 331q3-9 13-10l54 4q11 1 15 10l8 23q2 9-8 9l-78-6q-10-1-8-10z"/>
+    <path fill="#584752" stroke-width="4" d="M117 335q1-5 7-5l50 4q5 0 8 6l5 16-74-5z"/>
+    <path fill="none" stroke="#9a7980" stroke-width="3" d="m122 340 52 4m-54 3 57 4"/>
+    <ellipse cx="91" cy="311" rx="14" ry="18" transform="rotate(13 91 311)" fill="#ffe07b" stroke-width="6"/>
+    <ellipse cx="223" cy="323" rx="18" ry="22" transform="rotate(12 223 323)" fill="#ffe07b" stroke-width="6"/>
+    <path fill="none" stroke="#fff9dc" stroke-width="5" d="M90 303l-3 8m135 1-5 12"/>
+    <path fill="#fff4d9" d="M76 360l168 15q11 1 10 10-1 10-13 10L76 379q-12-1-11-10 1-10 11-9z"/>
+    <ellipse cx="277" cy="391" rx="32" ry="39" transform="rotate(13 277 391)" fill="#332932"/>
+    <ellipse cx="280" cy="393" rx="17" ry="23" transform="rotate(13 280 393)" fill="#ffca64" stroke-width="5"/>
+    <ellipse cx="280" cy="393" rx="7" ry="10" transform="rotate(13 280 393)" fill="#fff4da" stroke-width="3.5"/>
+  </g>
+</svg>

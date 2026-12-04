@@ -4,6 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tomica／Plarail 特價</title>
+  <meta name="description" content="查找 Tomica 多美小汽車與 Plarail 鐵道王國的特價商品及 funbox 活動。">
+  <meta name="theme-color" content="#ae3526">
+  <meta name="apple-mobile-web-app-title" content="Tomica特價">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
@@ -15,9 +20,14 @@
     </div>
   </header>
   <main class="wrap">
+    <div id="promotion"></div>
+    <noscript><p class="notice">請啟用 JavaScript 以載入商品與活動。</p></noscript>
     <label for="search">搜尋商品</label>
-    <input id="search" type="search" placeholder="輸入商品名稱">
-    <div class="tabs" role="group" aria-label="商品類型">
+    <div class="search-row">
+      <input id="search" type="search" placeholder="輸入商品名稱">
+      <button id="clear-search" type="button" aria-label="清除搜尋" hidden>清除</button>
+    </div>
+    <div class="segments" role="group" aria-label="商品類型">
       <button type="button" data-type="car" aria-pressed="true">汽車</button>
       <button type="button" data-type="train" aria-pressed="false">火車</button>
     </div>
@@ -43,5 +53,9 @@
     </div>
     <div id="products" class="grid"></div>
   </main>
+  <footer class="wrap">
+    <p>資料來自 PChome 24h、funbox 官網，約每小時（09:00–24:00）更新。價格以各通路為準，折扣依原價與現價的差額計算。</p>
+    <p><a href="https://cfelixplayground.com/lego-catalog/" target="_blank" rel="noopener">也在找樂高盒組？→ 樂高盒組資料庫<span class="visually-hidden">（另開新分頁）</span></a></p>
+  </footer>
 </body>
 </html>

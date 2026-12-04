@@ -68,6 +68,8 @@ def validate(data):
         raise ValueError("更新時間須為 ISO 8601 +08:00")
     if not isinstance(data.get("items"), list) or not data["items"]:
         raise ValueError("商品清單為空或格式錯誤")
+    if "promos" in data and not isinstance(data["promos"], list):
+        raise ValueError("活動清單格式錯誤")
     seen = set()
     for item in data["items"]:
         if not isinstance(item, dict) or any(
@@ -164,17 +166,32 @@ def fetch_pchome(client, args):
     return list(items.values())
 
 
-def write_data(data):
-    validate(data)
-    with NamedTemporaryFile(mode="w", encoding="utf-8", dir=DATA.parent, delete=False) as handle:
-        temporary = Path(handle.name)
+def write_data(data, path=None):
+    import fcntl
+    import os
+
+    path = DATA if path is None else path
+    # Lock the directory across the read, merge and replace. The data inode changes on replace.
+    directory = os.open(path.parent, os.O_RDONLY)
+    try:
+        fcntl.flock(directory, fcntl.LOCK_EX)
         try:
-            json.dump(data, handle, ensure_ascii=False, indent=2)
-            handle.write("\n")
-            handle.close()
-            temporary.replace(DATA)
-        finally:
-            temporary.unlink(missing_ok=True)
+            previous = json.loads(path.read_text(encoding="utf-8"))
+        except FileNotFoundError:
+            previous = {}
+        merged = {**previous, **data}
+        validate(merged)
+        with NamedTemporaryFile(mode="w", encoding="utf-8", dir=path.parent, delete=False) as handle:
+            temporary = Path(handle.name)
+            try:
+                json.dump(merged, handle, ensure_ascii=False, indent=2)
+                handle.write("\n")
+                handle.close()
+                temporary.replace(path)
+            finally:
+                temporary.unlink(missing_ok=True)
+    finally:
+        os.close(directory)
 
 
 def main():
