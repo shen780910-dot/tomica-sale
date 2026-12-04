@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tomica／Plarail 特價</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap heading">
+      <h1>Tomica／Plarail <span>特價</span></h1>
+      <p id="updated">最後更新：載入中</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <label for="search">搜尋商品</label>
+    <input id="search" type="search" placeholder="輸入商品名稱">
+    <div class="tabs" role="group" aria-label="商品類型">
+      <button type="button" data-type="car" aria-pressed="true">汽車</button>
+      <button type="button" data-type="train" aria-pressed="false">火車</button>
+    </div>
+    <div class="filters">
+      <div>
+        <span class="label" id="series-label">系列</span>
+        <div id="series" class="chips" role="group" aria-labelledby="series-label"></div>
+      </div>
+      <div>
+        <span class="label" id="source-label">通路</span>
+        <div id="source" class="chips" role="group" aria-labelledby="source-label"></div>
+      </div>
+    </div>
+    <div class="results">
+      <p id="status" role="status">載入商品中…</p>
+      <label for="sort">排序
+        <select id="sort">
+          <option value="discount">折扣幅度</option>
+          <option value="asc">價格低→高</option>
+          <option value="desc">價格高→低</option>
+        </select>
+      </label>
+    </div>
+    <div id="products" class="grid"></div>
+  </main>
+</body>
+</html>
