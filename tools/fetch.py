@@ -2,8 +2,10 @@
 import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 import json
 from pathlib import Path
+import re
 import sys
 from tempfile import NamedTemporaryFile
 import time
@@ -15,6 +17,13 @@ DATA = Path(__file__).resolve().parents[1] / "data.json"
 TAIPEI = timezone(timedelta(hours=8))
 KEYWORDS = ("tomica", "plarail", "多美", "鐵道王國")
 PCHOME = "https://ecshweb.pchome.com.tw/search/v4.3/all/results"
+FUNBOX = "https://shop.funbox.com.tw"
+FUNBOX_COLLECTION = f"{FUNBOX}/collections/{quote('tomica-小汽車')}"
+FUNBOX_LISTINGS = (
+    (f"{FUNBOX}/search?q=PLARAIL&page={{page}}", 30, 15),
+    (f"{FUNBOX}/search?q={quote('多美火車')}&page={{page}}", 30, 15),
+    (f"{FUNBOX_COLLECTION}?page={{page}}", 15, 40),
+)
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 BLACKLIST = (
     "衣服", "上衣", "服飾", "童裝", "短袖", "t恤", "t-shirt", "shirt",
@@ -99,10 +108,10 @@ class Client:
         self.next_request = 0
         self.opener = build_opener(NoRedirect())
 
-    def open(self, url, method="GET"):
+    def open(self, url, method="GET", timeout=15):
         time.sleep(max(0, self.next_request - time.monotonic()))
         try:
-            return self.opener.open(Request(url, method=method, headers={"User-Agent": UA}), timeout=15)
+            return self.opener.open(Request(url, method=method, headers={"User-Agent": UA}), timeout=timeout)
         finally:
             self.next_request = time.monotonic() + 1
 
@@ -166,6 +175,100 @@ def fetch_pchome(client, args):
     return list(items.values())
 
 
+class FunboxParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.cards = []
+        self.div_depth = 0
+        self.price_depth = 0
+        self.price_tag = None
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        classes = (attrs.get("class") or "").split()
+        if tag == "div":
+            if not self.div_depth and "product" in classes:
+                self.cards.append({"price": "", "orig": ""})
+                self.div_depth = 1
+            elif self.div_depth:
+                self.div_depth += 1
+                if "product_price" in classes:
+                    self.price_depth = self.div_depth
+        if not self.div_depth:
+            return
+        card = self.cards[-1]
+        if tag == "a" and "productClick" in classes and "href" not in card:
+            card["href"] = attrs.get("href")
+            card["name"] = attrs.get("data-name")
+        if tag == "img" and "img-lazy" in classes and attrs.get("data-src"):
+            card.setdefault("img", attrs["data-src"])
+        if self.price_depth and (tag == "del" or (tag == "span" and "price" in classes)):
+            self.price_tag = tag
+
+    def handle_endtag(self, tag):
+        if tag == self.price_tag:
+            self.price_tag = None
+        if tag == "div" and self.div_depth:
+            if self.div_depth == self.price_depth:
+                self.price_depth = 0
+                self.price_tag = None
+            self.div_depth -= 1
+
+    def handle_data(self, data):
+        if self.price_tag:
+            key = "orig" if self.price_tag == "del" else "price"
+            self.cards[-1][key] += data
+
+
+def funbox_price(value):
+    match = re.fullmatch(r"NT\$\s*(\d+|\d{1,3}(?:,\d{3})+)", value.strip())
+    return int(match[1].replace(",", "")) if match else None
+
+
+def fetch_funbox(client):
+    items = {}
+    saw_cards = False
+    for url_template, timeout, page_limit in FUNBOX_LISTINGS:
+        is_collection = url_template.startswith(FUNBOX_COLLECTION)
+        seen_ids = set()
+        for page in range(1, page_limit + 1):
+            parser = FunboxParser()
+            with client.open(url_template.format(page=page), timeout=timeout) as response:
+                parser.feed(response.read().decode("utf-8"))
+            parser.close()
+            if not parser.cards:
+                break
+            saw_cards = True
+            previous_count = len(seen_ids)
+            for card in parser.cards:
+                product = re.fullmatch(r"/products/([^/?#]+)", card.get("href") or "")
+                if is_collection and product:
+                    seen_ids.add(product[1])
+                name = (card.get("name") or "").strip()
+                category = classify(name)
+                price = funbox_price(card["price"])
+                orig = funbox_price(card["orig"])
+                if not category or not on_sale(price, orig):
+                    continue
+                img = card.get("img", "")
+                if img.startswith("//"):
+                    img = "https:" + img
+                if not product or not web_url(img):
+                    raise ValueError("funbox 特價商品缺少有效的商品連結或圖片")
+                item_id = product[1]
+                item_type, series = category
+                items[item_id] = {
+                    "id": item_id, "type": item_type, "series": series, "name": name,
+                    "img": img, "price": price, "orig": orig, "source": "funbox",
+                    "url": FUNBOX + product[0],
+                }
+            if is_collection and len(seen_ids) == previous_count:
+                break
+    if not saw_cards:
+        raise ValueError("搜尋結果解析到 0 張商品卡片")
+    return list(items.values())
+
+
 def write_data(data, path=None):
     import fcntl
     import os
@@ -209,20 +312,33 @@ def main():
         print(f"data.json：{error}", file=sys.stderr)
         return 1
 
-    print("funbox：未支援自動抓取，保留既有資料", file=sys.stderr)
     stamp = datetime.now(TAIPEI).isoformat(timespec="seconds")
-    try:
-        fresh = fetch_pchome(Client(), args)
-        if fresh:
+    client = Client()
+    failed = False
+    replacements = {}
+    for source, fetch in (("PChome", lambda: fetch_pchome(client, args)),
+                          ("funbox", lambda: fetch_funbox(client))):
+        try:
+            fresh = fetch()
+            if not fresh:
+                raise ValueError("抓到 0 件特價商品")
             validate({"updated": stamp, "items": fresh})
-        items = fresh + [item for item in previous["items"] if item["source"] != "PChome"]
-        write_data({"updated": stamp, "items": items})
-    except (OSError, ValueError, KeyError, TypeError) as error:
-        print(f"PChome：{error}；保留既有資料", file=sys.stderr)
-        items = previous["items"]
-        failed = True
-    else:
-        failed = False
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            print(f"{source}：{error}；保留既有資料", file=sys.stderr)
+            failed = True
+        else:
+            replacements[source] = fresh
+
+    items = previous["items"]
+    if replacements:
+        items = [item for fresh in replacements.values() for item in fresh]
+        items.extend(item for item in previous["items"] if item["source"] not in replacements)
+        try:
+            write_data({"updated": stamp, "items": items})
+        except (OSError, ValueError) as error:
+            print(f"data.json：{error}；保留既有資料", file=sys.stderr)
+            items = previous["items"]
+            failed = True
 
     types = Counter(item["type"] for item in items)
     sources = Counter(item["source"] for item in items)
