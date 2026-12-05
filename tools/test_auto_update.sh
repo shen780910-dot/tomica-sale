@@ -28,6 +28,7 @@ git clone -q "$sandbox/origin.git" peer
 
 export TEST_ROOT="$sandbox"
 cat > fake.py <<'PY'
+import fcntl
 import json
 import os
 from pathlib import Path
@@ -47,6 +48,10 @@ if mode == "remote":
     subprocess.run(["git", "add", "peer.txt"], cwd=peer, check=True)
     subprocess.run(["git", "commit", "-qm", "peer change"], cwd=peer, check=True)
     subprocess.run(["git", "push", "-q"], cwd=peer, check=True)
+
+if mode == "lock-directory":
+    directory = os.open(".", os.O_RDONLY)
+    fcntl.flock(directory, fcntl.LOCK_EX)
 
 path = Path("data.json")
 data = json.loads(path.read_text())
@@ -149,4 +154,43 @@ case_name='11 no mode runs both without a fetch argument'
 TOMICA_NO_PUSH=1 run_update 0 ok ok
 [[ "$(cat calls)" == $'promo\nfetch' ]]
 echo "PASS: $case_name"
-echo 'PASS: all 11 offline cases'
+
+case_name='12 fetch can lock the repo directory'
+before="$(local_head)"
+TOMICA_MAX_AGE_HOURS=0 TOMICA_NO_PUSH=1 \
+TOMICA_FETCH='/usr/bin/python3 -I ../fake.py fetch lock-directory' \
+    /usr/bin/python3 -I - "$updater" <<'PY'
+import os
+import signal
+import subprocess
+import sys
+
+with subprocess.Popen(["/bin/bash", sys.argv[1], "pchome"],
+                      start_new_session=True, stdout=subprocess.PIPE,
+                      stderr=subprocess.STDOUT) as update:
+    try:
+        output, _ = update.communicate(timeout=20)
+    except subprocess.TimeoutExpired:
+        os.killpg(update.pid, signal.SIGKILL)
+        output, _ = update.communicate()
+        sys.stderr.buffer.write(output)
+        sys.exit("Updater timed out after 20 seconds")
+    if update.returncode:
+        sys.stderr.buffer.write(output)
+        sys.exit(update.returncode)
+PY
+[[ "$(local_head)" != "$before" ]]
+/usr/bin/python3 -I - "$before" <<'PY'
+import json
+import subprocess
+import sys
+
+previous = json.loads(subprocess.check_output(["git", "-C", "auto", "show",
+                                              f"{sys.argv[1]}:data.json"]))
+current = json.loads(subprocess.check_output(["git", "-C", "auto", "show",
+                                             "HEAD:data.json"]))
+assert current["items"] and current["items"] == previous["items"]
+assert current["updated"] == previous["updated"] + "-fetch"
+PY
+echo "PASS: $case_name"
+echo 'PASS: all 12 offline cases'

@@ -34,9 +34,10 @@ if [[ -n "$mode" ]]; then
     fetch="$fetch --only $mode"
 fi
 
-# Hold an advisory lock on the repo directory while creating or reclaiming
-# the mkdir lock. This also protects a live run that exceeds 30 minutes.
-if ! { exec 9<"$repo"; } 2>/dev/null; then
+# Lock a dedicated file rather than the repo directory because fetch.py and
+# promo.py flock the directory themselves, which would deadlock.
+# This also protects a live run that exceeds 30 minutes.
+if ! { exec 9>>"$repo/.auto_update.flock"; } 2>/dev/null; then
     finish 1 'fail: cannot open repository directory'
 fi
 lock="$repo/.auto_update.lock"
