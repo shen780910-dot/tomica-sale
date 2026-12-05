@@ -34,10 +34,10 @@ from pathlib import Path
 import subprocess
 import sys
 
-tool, mode = sys.argv[1:]
+tool, mode, *options = sys.argv[1:]
 root = Path(os.environ["TEST_ROOT"])
 with (root / "calls").open("a") as calls:
-    print(tool, file=calls)
+    print(" ".join([tool, *options]), file=calls)
 if mode == "fail":
     sys.exit(1)
 if mode == "remote":
@@ -65,7 +65,7 @@ run_update() {
     : > calls
     export TOMICA_PROMO="/usr/bin/python3 -I ../fake.py promo $2"
     export TOMICA_FETCH="/usr/bin/python3 -I ../fake.py fetch $3"
-    /bin/bash "$updater" > run.log 2>&1 || actual=$?
+    /bin/bash "$updater" "${@:4}" > run.log 2>&1 || actual=$?
     if [[ "$actual" != "$1" ]]; then
         cat run.log >&2
         echo "FAIL: $case_name (expected exit $1, got $actual)" >&2
@@ -135,4 +135,18 @@ TOMICA_NO_PUSH=1 run_update 0 ok change
 [[ "$(local_head)" != "$before" && "$(remote_head)" == "$before" ]]
 [[ ! -e auto/.auto_update.lock ]]
 echo "PASS: $case_name"
-echo 'PASS: all 8 offline cases'
+case_name='9 pchome mode skips promo'
+TOMICA_NO_PUSH=1 run_update 0 fail ok pchome
+[[ "$(cat calls)" == 'fetch --only pchome' ]]
+echo "PASS: $case_name"
+
+case_name='10 funbox mode runs promo'
+TOMICA_NO_PUSH=1 run_update 0 ok ok funbox
+[[ "$(cat calls)" == $'promo\nfetch --only funbox' ]]
+echo "PASS: $case_name"
+
+case_name='11 no mode runs both without a fetch argument'
+TOMICA_NO_PUSH=1 run_update 0 ok ok
+[[ "$(cat calls)" == $'promo\nfetch' ]]
+echo "PASS: $case_name"
+echo 'PASS: all 11 offline cases'

@@ -2,7 +2,9 @@
 import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
+from decimal import Decimal
 from html.parser import HTMLParser
+from http.client import HTTPException
 import json
 from pathlib import Path
 import re
@@ -18,11 +20,10 @@ TAIPEI = timezone(timedelta(hours=8))
 KEYWORDS = ("tomica", "plarail", "多美", "鐵道王國")
 PCHOME = "https://ecshweb.pchome.com.tw/search/v4.3/all/results"
 FUNBOX = "https://shop.funbox.com.tw"
-FUNBOX_COLLECTION = f"{FUNBOX}/collections/{quote('tomica-小汽車')}"
-FUNBOX_LISTINGS = (
-    (f"{FUNBOX}/search?q=PLARAIL&page={{page}}", 30, 15),
-    (f"{FUNBOX}/search?q={quote('多美火車')}&page={{page}}", 30, 15),
-    (f"{FUNBOX_COLLECTION}?page={{page}}", 15, 40),
+FUNBOX_PRODUCT = re.compile(r"/products/((?:tp|tm|tw)[A-Za-z0-9_-]+)")
+JSON_NUMBER = r"-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?"
+FUNBOX_PRICES = re.compile(
+    rf'"price"\s*:\s*({JSON_NUMBER}),\s*"compare_at_price"\s*:\s*({JSON_NUMBER})(?![\w.+-])'
 )
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 BLACKLIST = (
@@ -31,6 +32,7 @@ BLACKLIST = (
     "著色本", "圖鑑", "收納", "置物", "展示盒", "書包", "背包", "提袋", "手提包",
     "側背包", "水壺", "餐具", "便當盒", "口罩", "毛巾", "鑰匙圈", "keychain",
     "backpack", "storage", "stationery", "pencil case", "tote bag",
+    "帽t", "外套",
 )
 
 
@@ -175,98 +177,92 @@ def fetch_pchome(client, args):
     return list(items.values())
 
 
-class FunboxParser(HTMLParser):
+class FunboxProductParser(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.cards = []
-        self.div_depth = 0
-        self.price_depth = 0
-        self.price_tag = None
+        self.scripts = []
+        self.in_json_ld = False
 
     def handle_starttag(self, tag, attrs):
-        attrs = dict(attrs)
-        classes = (attrs.get("class") or "").split()
-        if tag == "div":
-            if not self.div_depth and "product" in classes:
-                self.cards.append({"price": "", "orig": ""})
-                self.div_depth = 1
-            elif self.div_depth:
-                self.div_depth += 1
-                if "product_price" in classes:
-                    self.price_depth = self.div_depth
-        if not self.div_depth:
-            return
-        card = self.cards[-1]
-        if tag == "a" and "productClick" in classes and "href" not in card:
-            card["href"] = attrs.get("href")
-            card["name"] = attrs.get("data-name")
-        if tag == "img" and "img-lazy" in classes and attrs.get("data-src"):
-            card.setdefault("img", attrs["data-src"])
-        if self.price_depth and (tag == "del" or (tag == "span" and "price" in classes)):
-            self.price_tag = tag
+        if tag == "script":
+            self.in_json_ld = dict(attrs).get("type") == "application/ld+json"
 
     def handle_endtag(self, tag):
-        if tag == self.price_tag:
-            self.price_tag = None
-        if tag == "div" and self.div_depth:
-            if self.div_depth == self.price_depth:
-                self.price_depth = 0
-                self.price_tag = None
-            self.div_depth -= 1
+        if tag == "script":
+            self.in_json_ld = False
 
     def handle_data(self, data):
-        if self.price_tag:
-            key = "orig" if self.price_tag == "del" else "price"
-            self.cards[-1][key] += data
+        if self.in_json_ld:
+            self.scripts.append(data)
 
 
-def funbox_price(value):
-    match = re.fullmatch(r"NT\$\s*(\d+|\d{1,3}(?:,\d{3})+)", value.strip())
-    return int(match[1].replace(",", "")) if match else None
+def parse_funbox_product(html, item_id, url):
+    parser = FunboxProductParser()
+    parser.feed(html)
+    parser.close()
+    for script in parser.scripts:
+        try:
+            product = json.loads(script)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(product, dict) and product.get("@type") == "Product":
+            break
+    else:
+        raise ValueError("商品頁缺少有效的 Product 結構化資料")
+
+    name = product.get("name")
+    if not isinstance(name, str) or not name.strip():
+        raise ValueError("商品頁缺少商品名稱")
+    category = classify(name)
+    prices = FUNBOX_PRICES.search(html)
+    if not category or not prices:
+        return None
+
+    price, orig = map(Decimal, prices.groups())
+    if price != price.to_integral_value() or orig != orig.to_integral_value():
+        raise ValueError("商品價格須為整數")
+    price, orig = int(price), int(orig)
+    if not on_sale(price, orig):
+        return None
+
+    img = product.get("image")
+    if isinstance(img, list):
+        img = img[0] if img else None
+    if isinstance(img, str) and img.startswith("//"):
+        img = "https:" + img
+    if not web_url(img):
+        raise ValueError("商品頁缺少有效的圖片網址")
+    item_type, series = category
+    return {
+        "id": item_id, "type": item_type, "series": series, "name": name,
+        "img": img, "price": price, "orig": orig, "source": "funbox", "url": url,
+    }
 
 
 def fetch_funbox(client):
-    items = {}
-    saw_cards = False
-    for url_template, timeout, page_limit in FUNBOX_LISTINGS:
-        is_collection = url_template.startswith(FUNBOX_COLLECTION)
-        seen_ids = set()
-        for page in range(1, page_limit + 1):
-            parser = FunboxParser()
-            with client.open(url_template.format(page=page), timeout=timeout) as response:
-                parser.feed(response.read().decode("utf-8"))
-            parser.close()
-            if not parser.cards:
-                break
-            saw_cards = True
-            previous_count = len(seen_ids)
-            for card in parser.cards:
-                product = re.fullmatch(r"/products/([^/?#]+)", card.get("href") or "")
-                if is_collection and product:
-                    seen_ids.add(product[1])
-                name = (card.get("name") or "").strip()
-                category = classify(name)
-                price = funbox_price(card["price"])
-                orig = funbox_price(card["orig"])
-                if not category or not on_sale(price, orig):
-                    continue
-                img = card.get("img", "")
-                if img.startswith("//"):
-                    img = "https:" + img
-                if not product or not web_url(img):
-                    raise ValueError("funbox 特價商品缺少有效的商品連結或圖片")
-                item_id = product[1]
-                item_type, series = category
-                items[item_id] = {
-                    "id": item_id, "type": item_type, "series": series, "name": name,
-                    "img": img, "price": price, "orig": orig, "source": "funbox",
-                    "url": FUNBOX + product[0],
-                }
-            if is_collection and len(seen_ids) == previous_count:
-                break
-    if not saw_cards:
-        raise ValueError("搜尋結果解析到 0 張商品卡片")
-    return list(items.values())
+    with client.open(f"{FUNBOX}/sitemap.xml", timeout=30) as response:
+        ids = sorted(set(FUNBOX_PRODUCT.findall(response.read().decode("utf-8"))))
+    if not ids:
+        raise ValueError("sitemap 未找到 tp、tm 或 tw 商品")
+
+    items = []
+    skipped = errors = 0
+    for item_id in ids:
+        url = f"{FUNBOX}/products/{item_id}"
+        try:
+            with client.open(url, timeout=30) as response:
+                item = parse_funbox_product(response.read().decode("utf-8"), item_id, url)
+        except (OSError, HTTPException, ValueError, ArithmeticError):
+            errors += 1
+        else:
+            if item is None:
+                skipped += 1
+            else:
+                items.append(item)
+    print(f"funbox：掃描 {len(ids)} 頁，略過 {skipped} 頁，錯誤 {errors} 頁，特價 {len(items)} 件", file=sys.stderr)
+    if errors * 5 > len(ids):
+        raise ValueError("商品頁錯誤超過 20%")
+    return items
 
 
 def write_data(data, path=None):
@@ -302,6 +298,7 @@ def main():
     parser.add_argument("--price-field", default="Price", help="已驗證的 PChome 售價欄位，可使用點號指定巢狀欄位")
     parser.add_argument("--orig-field", default="OriginPrice", help="已驗證的 PChome 原價欄位，可使用點號指定巢狀欄位")
     parser.add_argument("--image-prefix", default="https://cs-a.ecimg.tw", help="相對圖片路徑使用的 PChome 網域")
+    parser.add_argument("--only", choices=("pchome", "funbox"), help="只更新指定來源，預設更新兩個來源")
     args = parser.parse_args()
     try:
         previous = json.loads(DATA.read_text(encoding="utf-8"))
@@ -318,12 +315,14 @@ def main():
     replacements = {}
     for source, fetch in (("PChome", lambda: fetch_pchome(client, args)),
                           ("funbox", lambda: fetch_funbox(client))):
+        if args.only and args.only != source.lower():
+            continue
         try:
             fresh = fetch()
             if not fresh:
                 raise ValueError("抓到 0 件特價商品")
             validate({"updated": stamp, "items": fresh})
-        except (OSError, ValueError, KeyError, TypeError) as error:
+        except (OSError, HTTPException, ValueError, KeyError, TypeError) as error:
             print(f"{source}：{error}；保留既有資料", file=sys.stderr)
             failed = True
         else:

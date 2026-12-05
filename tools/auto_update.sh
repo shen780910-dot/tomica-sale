@@ -25,6 +25,15 @@ run_logged() {
     return "${PIPESTATUS[0]}"
 }
 
+mode=${1-}
+case "$#:$mode" in
+    0:|1:pchome|1:funbox) ;;
+    *) finish 1 '用法：auto_update.sh [pchome|funbox]' ;;
+esac
+if [[ -n "$mode" ]]; then
+    fetch="$fetch --only $mode"
+fi
+
 # Hold an advisory lock on the repo directory while creating or reclaiming
 # the mkdir lock. This also protects a live run that exceeds 30 minutes.
 if ! { exec 9<"$repo"; } 2>/dev/null; then
@@ -75,7 +84,9 @@ fi
 
 promo_status=0
 fetch_status=0
-run_logged /bin/bash -c "$promo" || promo_status=$?
+if [[ "$mode" != pchome ]]; then
+    run_logged /bin/bash -c "$promo" || promo_status=$?
+fi
 run_logged /bin/bash -c "$fetch" || fetch_status=$?
 log "tools: promo=$promo_status fetch=$fetch_status"
 
