@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 from decimal import Decimal
+import hmac
 from html.parser import HTMLParser
 from http.client import HTTPException
 import json
@@ -19,11 +20,27 @@ DATA = Path(__file__).resolve().parents[1] / "data.json"
 TAIPEI = timezone(timedelta(hours=8))
 KEYWORDS = ("tomica", "plarail", "多美", "鐵道王國")
 PCHOME = "https://ecshweb.pchome.com.tw/search/v4.3/all/results"
+COUPANG = "https://api-gateway.tw.coupang.com"
+COUPANG_PATH = "/v2/providers/affiliate_open_api/apis/openapi/products/search"
+COUPANG_KEYWORDS = (
+    "PLARAIL", "多美火車", "鐵道王國", "PLARAIL 新幹線", "PLARAIL 軌道", "PLARAIL 車站",
+    "PLARAIL 平交道", "PLARAIL S", "PLARAIL J", "PLARAIL R", "PLARAIL ES", "PLARAIL 台鐵",
+    "PLARAIL 湯瑪士", "PLARAIL 蒸汽火車", "PLARAIL 貨物列車", "PLARAIL 套組", "TOMICA",
+    "TOMICA 小汽車", "多美小汽車", "TOMICA Premium", "Dream TOMICA", "TOMICA 迪士尼",
+    "TOMICA 城鎮", "TOMICA 工程車", "TOMICA 警車", "TOMICA 消防車", "TOMICA 巴士",
+    "TOMICA 卡車", "TOMICA 停車場", "TOMICA 禮盒",
+)
+PRODUCT_CODE = re.compile(r"(?<![a-z0-9])(?:tp|tm|tw)[0-9]{4,6}(?![a-z0-9])", re.I | re.ASCII)
+ROUTE_NUMBER = re.compile(r"(?<![a-z0-9])(?:es|s|j|r)-?[0-9]{1,2}(?![a-z0-9])", re.I | re.ASCII)
+GENERIC_TRAIN_WORD = re.compile(
+    r"(?<![a-z0-9])(?:takara|tomy|plarail)(?![a-z0-9])"
+    r"|鐵道王國|多美火車|多美|火車|列車|軌道|場景|配件|新幹線|特急|車站"
+)
 FUNBOX = "https://shop.funbox.com.tw"
 FUNBOX_PRODUCT = re.compile(r"/products/((?:tp|tm|tw)[A-Za-z0-9_-]+)")
 JSON_NUMBER = r"-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?"
 FUNBOX_PRICES = re.compile(
-    rf'"price"\s*:\s*({JSON_NUMBER}),\s*"compare_at_price"\s*:\s*({JSON_NUMBER})(?![\w.+-])'
+    rf'"price"\s*:\s*({JSON_NUMBER}),\s*"compare_at_price"\s*:\s*({JSON_NUMBER}|null)(?![\w.+-])'
 )
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 BLACKLIST = (
@@ -59,8 +76,9 @@ def classify(name):
     return None
 
 
-def on_sale(price, orig):
-    return type(price) is int and type(orig) is int and 0 < price < orig
+def on_sale(price, orig, allow_decimal=False):
+    return (type(price) in ((int, float) if allow_decimal else (int,))
+            and type(orig) is int and 0 < price < orig)
 
 
 def discount(price, orig):
@@ -88,9 +106,9 @@ def validate(data):
             for key in ("id", "type", "series", "name", "img", "source", "url")
         ):
             raise ValueError("商品文字欄位缺失或無效")
-        if item["type"] not in ("car", "train") or item["source"] not in ("PChome", "funbox"):
+        if item["type"] not in ("car", "train") or item["source"] not in ("PChome", "funbox", "酷澎"):
             raise ValueError("商品類型或來源無效")
-        if not on_sale(item.get("price"), item.get("orig")):
+        if not on_sale(item.get("price"), item.get("orig"), item["source"] == "酷澎"):
             raise ValueError("商品價格無效")
         if not web_url(item["img"]) or not web_url(item["url"]):
             raise ValueError("商品網址無效")
@@ -110,12 +128,13 @@ class Client:
         self.next_request = 0
         self.opener = build_opener(NoRedirect())
 
-    def open(self, url, method="GET", timeout=15):
+    def open(self, url, method="GET", timeout=15, headers=None, spacing=1):
         time.sleep(max(0, self.next_request - time.monotonic()))
         try:
-            return self.opener.open(Request(url, method=method, headers={"User-Agent": UA}), timeout=timeout)
+            request = Request(url, method=method, headers={"User-Agent": UA, **(headers or {})})
+            return self.opener.open(request, timeout=timeout)
         finally:
-            self.next_request = time.monotonic() + 1
+            self.next_request = time.monotonic() + spacing
 
 
 def field(product, path):
@@ -196,7 +215,7 @@ class FunboxProductParser(HTMLParser):
             self.scripts.append(data)
 
 
-def parse_funbox_product(html, item_id, url):
+def parse_funbox_product(html, item_id, url, catalog=None):
     parser = FunboxProductParser()
     parser.feed(html)
     parser.close()
@@ -215,14 +234,30 @@ def parse_funbox_product(html, item_id, url):
         raise ValueError("商品頁缺少商品名稱")
     category = classify(name)
     prices = FUNBOX_PRICES.search(html)
-    if not category or not prices:
+    if not prices:
+        # The structured offer supplies the current price on pages without a comparison price.
+        if catalog is not None:
+            offers = product.get("offers")
+            if isinstance(offers, list):
+                offers = offers[0] if offers else None
+            if isinstance(offers, dict) and type(offers.get("price")) in (str, int, float):
+                try:
+                    price = Decimal(str(offers["price"]))
+                    if price.is_finite() and price > 0 and price == price.to_integral_value():
+                        catalog[item_id.lower()] = (name, int(price))
+                except ArithmeticError:
+                    pass
         return None
 
-    price, orig = map(Decimal, prices.groups())
+    current, comparison = prices.groups()
+    price = Decimal(current)
+    orig = Decimal(comparison if comparison != "null" else "0")
     if price != price.to_integral_value() or orig != orig.to_integral_value():
         raise ValueError("商品價格須為整數")
     price, orig = int(price), int(orig)
-    if not on_sale(price, orig):
+    if catalog is not None:
+        catalog[item_id.lower()] = (name, max(price, orig))
+    if not category or not on_sale(price, orig):
         return None
 
     img = product.get("image")
@@ -239,7 +274,7 @@ def parse_funbox_product(html, item_id, url):
     }
 
 
-def fetch_funbox(client):
+def fetch_funbox(client, catalog=None):
     with client.open(f"{FUNBOX}/sitemap.xml", timeout=30) as response:
         ids = sorted(set(FUNBOX_PRODUCT.findall(response.read().decode("utf-8"))))
     if not ids:
@@ -251,7 +286,7 @@ def fetch_funbox(client):
         url = f"{FUNBOX}/products/{item_id}"
         try:
             with client.open(url, timeout=30) as response:
-                item = parse_funbox_product(response.read().decode("utf-8"), item_id, url)
+                item = parse_funbox_product(response.read().decode("utf-8"), item_id, url, catalog)
         except (OSError, HTTPException, ValueError, ArithmeticError):
             errors += 1
         else:
@@ -263,6 +298,137 @@ def fetch_funbox(client):
     if errors * 5 > len(ids):
         raise ValueError("商品頁錯誤超過 20%")
     return items
+
+
+def read_coupang_credentials():
+    try:
+        lines = (Path.home() / ".config/tomica-sale/coupang.env").read_text(encoding="utf-8").splitlines()
+    except (OSError, ValueError, RuntimeError):
+        return None
+    values = {}
+    for line in lines:
+        key, _, value = line.partition("=")
+        if key.strip() in ("COUPANG_ACCESS_KEY", "COUPANG_SECRET_KEY"):
+            values[key.strip()] = value.strip()
+    access, secret = values.get("COUPANG_ACCESS_KEY"), values.get("COUPANG_SECRET_KEY")
+    return (access, secret) if access and secret else None
+
+
+def coupang_authorization(access, secret, query, now):
+    date = now.strftime("%y%m%dT%H%M%SZ")
+    message = date + "GET" + COUPANG_PATH + query
+    signature = hmac.digest(secret.encode(), message.encode(), "sha256").hex()
+    return f"CEA algorithm=HmacSHA256, access-key={access}, signed-date={date}, signature={signature}"
+
+
+def route_numbers(name):
+    return {route.upper().replace("-", "") for route in ROUTE_NUMBER.findall(name)}
+
+
+def train_name_tokens(name):
+    name = unicodedata.normalize("NFKC", name).casefold()
+    name = GENERIC_TRAIN_WORD.sub(" ", ROUTE_NUMBER.sub(" ", name))
+    tokens = {word for word in re.findall(r"[a-z0-9]{3,}", name) if not word.isdigit()}
+    previous = ""
+    for character in name:
+        unicode_name = unicodedata.name(character, "")
+        if unicodedata.category(character).startswith("L") and unicode_name.startswith(
+            ("CJK ", "HIRAGANA ", "KATAKANA")
+        ):
+            if previous:
+                tokens.add(previous + character)
+            previous = character
+        else:
+            previous = ""
+    return tokens
+
+
+def fetch_coupang(client, catalog):
+    queries = products_seen = matched = 0
+    kept = []
+    try:
+        credentials = read_coupang_credentials()
+        if not credentials:
+            print("酷澎：缺少 API 憑證；保留既有資料", file=sys.stderr)
+            return []
+
+        routes = {}
+        for item_id, (name, _) in catalog.items():
+            category = classify(name)
+            if category and category[0] == "train":
+                for route in route_numbers(name):
+                    routes.setdefault(route, []).append(item_id)
+
+        seen = set()
+        for keyword in COUPANG_KEYWORDS:
+            queries += 1
+            query = urlencode({"keyword": keyword, "limit": 10})
+            auth = coupang_authorization(*credentials, query, datetime.now(timezone.utc))
+            with client.open(f"{COUPANG}{COUPANG_PATH}?{query}", timeout=30,
+                             headers={"Authorization": auth}, spacing=2) as response:
+                payload = json.load(response)
+            if payload["rCode"] != "0":
+                raise ValueError("API 回傳錯誤")
+            products = payload["data"]["productData"]
+            if not isinstance(products, list):
+                raise ValueError("商品清單格式錯誤")
+            products_seen += len(products)
+            for product in products:
+                product_id = product["productId"]
+                if type(product_id) not in (int, str) or not str(product_id).strip():
+                    raise ValueError("商品編號格式錯誤")
+                product_id = str(product_id)
+                if product_id in seen:
+                    continue
+                seen.add(product_id)
+                name = product["productName"]
+                category = classify(name)
+                if not category:
+                    continue
+                item_type, series = category
+                code = PRODUCT_CODE.search(name)
+                if code:
+                    funbox_id = code[0].lower()
+                elif item_type == "train":
+                    numbers = route_numbers(name)
+                    candidates = routes.get(next(iter(numbers)), []) if len(numbers) == 1 else []
+                    if len(candidates) != 1:
+                        continue
+                    funbox_id = candidates[0]
+                    if not train_name_tokens(name) & train_name_tokens(catalog[funbox_id][0]):
+                        continue
+                else:
+                    continue
+                if funbox_id not in catalog:
+                    continue
+                matched += 1
+                funbox_name, orig = catalog[funbox_id]
+                price = product["productPrice"]
+                if not on_sale(price, orig, allow_decimal=True):
+                    continue
+                img, url = product["productImage"], product["productUrl"]
+                if (not web_url(img) or not img.startswith("https://")
+                        or not web_url(url) or not url.startswith("https://")):
+                    continue
+                hostname = urlsplit(url).hostname
+                if hostname != "coupang.onelink.me" and not hostname.endswith(".coupang.com"):
+                    continue
+                item = {
+                    "id": product_id, "type": item_type, "series": series, "name": name,
+                    "img": img, "price": price, "orig": orig, "source": "酷澎", "url": url,
+                }
+                kept.append((item, funbox_id, funbox_name))
+    except (OSError, HTTPException, ValueError, KeyError, TypeError):
+        kept.clear()
+        # Never log details from authenticated requests or their responses.
+        raise ValueError("API 查詢失敗") from None
+    finally:
+        print(f"酷澎：查詢 {queries} 次，商品 {products_seen} 件，比對 {matched} 件，較便宜 {len(kept)} 件",
+              file=sys.stderr)
+    for item, funbox_id, funbox_name in kept:
+        print(f'酷澎：{item["name"]} NT${item["price"]} ↔ {funbox_id} {funbox_name} NT${item["orig"]}',
+              file=sys.stderr)
+    return [item for item, _, _ in kept]
 
 
 def write_data(data, path=None):
@@ -298,7 +464,7 @@ def main():
     parser.add_argument("--price-field", default="Price", help="已驗證的 PChome 售價欄位，可使用點號指定巢狀欄位")
     parser.add_argument("--orig-field", default="OriginPrice", help="已驗證的 PChome 原價欄位，可使用點號指定巢狀欄位")
     parser.add_argument("--image-prefix", default="https://cs-a.ecimg.tw", help="相對圖片路徑使用的 PChome 網域")
-    parser.add_argument("--only", choices=("pchome", "funbox"), help="只更新指定來源，預設更新兩個來源")
+    parser.add_argument("--only", choices=("pchome", "funbox"), help="只更新指定來源（funbox 含酷澎），預設更新全部來源")
     args = parser.parse_args()
     try:
         previous = json.loads(DATA.read_text(encoding="utf-8"))
@@ -313,8 +479,9 @@ def main():
     client = Client()
     failed = False
     replacements = {}
+    catalog = {}
     for source, fetch in (("PChome", lambda: fetch_pchome(client, args)),
-                          ("funbox", lambda: fetch_funbox(client))):
+                          ("funbox", lambda: fetch_funbox(client, catalog))):
         if args.only and args.only != source.lower():
             continue
         try:
@@ -327,6 +494,16 @@ def main():
             failed = True
         else:
             replacements[source] = fresh
+
+    if "funbox" in replacements:
+        try:
+            fresh = fetch_coupang(client, catalog)
+            if fresh:
+                validate({"updated": stamp, "items": fresh})
+                replacements["酷澎"] = fresh
+        except ValueError as error:
+            print(f"酷澎：{error}；保留既有資料", file=sys.stderr)
+            failed = True
 
     items = previous["items"]
     if replacements:
@@ -342,7 +519,7 @@ def main():
     types = Counter(item["type"] for item in items)
     sources = Counter(item["source"] for item in items)
     print(f'汽車 {types["car"]} 件，火車 {types["train"]} 件')
-    print(f'PChome {sources["PChome"]} 件，funbox {sources["funbox"]} 件')
+    print(f'PChome {sources["PChome"]} 件，funbox {sources["funbox"]} 件，酷澎 {sources["酷澎"]} 件')
     for item in items[:3]:
         print(f'{item["id"]} | {item["name"]} | NT${item["price"]} / NT${item["orig"]} | -{discount(item["price"], item["orig"])}%')
     return int(failed)

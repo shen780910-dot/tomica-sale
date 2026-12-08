@@ -69,9 +69,14 @@ function card(item) {
   const prices = node("p", "", "prices");
   const price = node("strong");
   const original = node("del");
-  price.append(node("span", "特價 ", "visually-hidden"), node("span", money(item.price)));
-  original.append(node("span", "原價 ", "visually-hidden"), node("span", money(item.orig)));
-  prices.append(price, original, node("span", `-${discount(item)}%`, "discount"));
+  const isCoupang = item.source === "酷澎";
+  price.append(node("span", "特價 ", "visually-hidden"),
+    node("span", isCoupang ? `NT$${item.price.toLocaleString("zh-TW")}` : money(item.price)));
+  if (!isCoupang) original.append(node("span", "原價 ", "visually-hidden"));
+  original.append(node("span", money(item.orig)));
+  const listPrice = isCoupang ? node("small", "funbox定價 ") : original;
+  if (isCoupang) listPrice.append(original);
+  prices.append(price, listPrice, node("span", `-${discount(item)}%`, "discount"));
   const name = node("h2", item.name);
   name.title = item.name;
   body.append(prices, name, node("p", `${item.series} · ${item.source}`, "meta"));
@@ -124,7 +129,7 @@ function renderPromotion() {
     .sort((a, b) => b.lines.length - a.lines.length || b.end.localeCompare(a.end));
   promotion.replaceChildren();
   if (!promo) return;
-  const compact = state.source === "PChome";
+  const compact = state.source === "PChome" || state.source === "酷澎";
   const banner = node("aside", "", compact ? "promo promo-compact" : "promo");
   banner.setAttribute("role", "region");
   banner.setAttribute("aria-label", "funbox 活動");

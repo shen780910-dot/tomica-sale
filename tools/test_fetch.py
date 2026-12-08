@@ -1,5 +1,6 @@
 """Offline self-test, including when Python runs in isolated mode."""
 from contextlib import redirect_stderr, redirect_stdout
+from datetime import datetime, timezone
 from email.message import Message
 from http.client import IncompleteRead
 from io import BytesIO, StringIO
@@ -81,9 +82,18 @@ class FakeClient:
         self.pages = pages
         self.pchome_price = pchome_price
         self.requests = []
+        self.coupang = []
+        self.signed_requests = []
 
-    def open(self, url, method="GET", timeout=15):
+    def open(self, url, method="GET", timeout=15, headers=None, spacing=1):
         self.requests.append((url, timeout))
+        if url.startswith("https://api-gateway.tw.coupang.com/"):
+            assert method == "GET" and timeout == 30 and spacing == 2
+            self.signed_requests.append(headers["Authorization"])
+            payload = self.coupang.pop(0)
+            if isinstance(payload, Exception):
+                raise payload
+            return BytesIO(json.dumps(payload).encode())
         if url.startswith(code["FUNBOX"] + "/"):
             page = self.pages[url]
             assert method == "GET"
@@ -177,7 +187,8 @@ with TemporaryDirectory() as directory:
     ):
         path.write_text(json.dumps(previous), encoding="utf-8")
         errors = StringIO()
-        with patch.dict(main.__globals__, {"DATA": path, "Client": lambda: fake}), \
+        with patch.dict(main.__globals__, {"DATA": path, "Client": lambda: fake,
+                                         "read_coupang_credentials": lambda: None}), \
                 patch("sys.argv", ["fetch.py", *only]), redirect_stderr(errors), redirect_stdout(StringIO()):
             assert main() == status
         if reason:
@@ -193,3 +204,127 @@ with TemporaryDirectory() as directory:
         if expected == previous["items"]:
             assert saved == previous
 print("通過：來源獨立更新及失敗時保留既有資料")
+
+date = datetime(2026, 12, 8, 1, 2, 3, tzinfo=timezone.utc)
+assert code["coupang_authorization"](
+    "test-access", "test-secret", "keyword=PLARAIL+%E8%BB%8C%E9%81%93&limit=10", date
+) == (
+    "CEA algorithm=HmacSHA256, access-key=test-access, signed-date=261208T010203Z, "
+    "signature=02de663c2c9c98e6d12c9b409ffb5f76aad51a453bb3815f90501c936a070271"
+)
+print("通過：酷澎固定時間簽章")
+
+old_coupang = {
+    **train_item, "id": "old-coupang", "source": "酷澎",
+    "url": "https://www.tw.coupang.com/products/old",
+}
+previous["items"].append(old_coupang)
+
+
+def coupang_product(product_id, name, price):
+    return {
+        "productId": product_id, "productName": name, "productPrice": price,
+        "productImage": item["img"], "productUrl": old_coupang["url"],
+        "firstPurchasePrice": 1,
+    }
+
+
+for accepted, coupang_name, funbox_name in (
+    (True, "TAKARA TOMY PLARAIL 鐵道王國 度假村 白神青池 S-51",
+     "PLARAIL 多美火車 S-51 Resort 白神號列車(青池)"),
+    (True, "TAKARA TOMY PLARAIL 鐵道王國 複線橋墩6個 J-22 軌道配件組",
+     "PLARAIL 火車場景 J-22 複線橋墩"),
+    (True, "TAKARA TOMY PLARAIL 鐵道王國 R-04複線直軌",
+     "PLARAIL 火車軌道 R-04 複線直軌"),
+    (True, "TAKARA TOMY PLARAIL 鐵道王國 ES-12 創意彩繪列車",
+     "PLARAIL 多美火車 ES-12 創意彩繪列車"),
+    (False, "TAKARA TOMY PLARAIL 鐵道王國 S-19 系北斗號",
+     "PLARAIL 多美火車 S-19 E657系特急HITACHI(緋紅花色)"),
+    (False, "TAKARA TOMY PLARAIL 鐵道王國 S-51 PLARAIL鐵道SPEE",
+     "PLARAIL 多美火車 S-51 Resort 白神號列車(青池)"),
+):
+    fake = FakeClient({})
+    fake.coupang = [{"rCode": "0", "data": {"productData": [
+        coupang_product(1, coupang_name, 1000),
+    ]}}]
+    fetch_coupang = code["fetch_coupang"]
+    with patch.dict(fetch_coupang.__globals__, {
+        "read_coupang_credentials": lambda: ("test-access", "test-secret"),
+        "COUPANG_KEYWORDS": ("PLARAIL",),
+    }), redirect_stderr(StringIO()):
+        rows = fetch_coupang(fake, {"tp1001": (funbox_name, 1699)})
+    assert [row["id"] for row in rows] == (["1"] if accepted else []), coupang_name
+print("通過：酷澎路線編號比對需有共同名稱詞")
+
+
+onelink_url = "https://coupang.onelink.me/example/product"
+result = {"rCode": "0", "data": {"productData": [
+    {**coupang_product(1, "PLARAIL tP99742", 1000), "productUrl": onelink_url},
+    coupang_product(2, "PLARAIL TP99999 J12 橋墩", 1000),
+    coupang_product(3, "PLARAIL J12 橋墩", 1500.5),
+    coupang_product(4, "PLARAIL ES-12 彩繪", 1500),
+    coupang_product(5, "PLARAIL R12 直軌", 1000),
+    coupang_product(6, "PLARAIL J12 ES-12 橋墩 彩繪", 1000),
+    coupang_product(7, "PLARAIL E235", 1000),
+    coupang_product(8, "PLARAIL S-12 白神", 1699),
+    coupang_product(9, "PLARAIL XTP99742Z", 1000),
+    {**coupang_product(10, "PLARAIL tP99742", 1000),
+     "productUrl": "https://evil.onelink.me/example/product"},
+    {**coupang_product(11, "PLARAIL tP99742", 1000),
+     "productUrl": "https://www.coupang.com.example/product"},
+]}}
+route_pages = {
+    "tp1001": ("PLARAIL J-12 橋墩", 1500),
+    "tp1002": ("PLARAIL ES12 彩繪", None),
+    "tp1003": ("PLARAIL R-12 直軌", 1699),
+    "tp1004": ("PLARAIL R12 直軌", 1699),
+    "tp1005": ("PLARAIL S-12 白神", 1699),
+}
+train_pages.update({
+    sitemap_url: sitemap("tp99742", *route_pages),
+    **{product_url + key: product_page(name, f'"compare_at_price":{orig or "null"}')
+       for key, (name, orig) in route_pages.items()},
+})
+
+with TemporaryDirectory() as directory:
+    path = Path(directory) / "data.json"
+    credentials = Path(directory) / ".config/tomica-sale/coupang.env"
+    credentials.parent.mkdir(parents=True)
+    for available, only, responses, status, ids, calls in (
+        (None, [], [], 0, ["old-coupang"], 0),
+        (True, ["--only", "funbox"], [result] * 30, 0, ["1", "3", "4"], 30),
+        (True, [], [{"rCode": "0", "data": {"productData": []}}] * 30, 0, ["old-coupang"], 30),
+        (True, [], [result, {"rCode": "test-access"}], 1, ["old-coupang"], 2),
+        (True, [], [OSError("test-secret")], 1, ["old-coupang"], 1),
+        (False, [], [], 0, ["old-coupang"], 0),
+        (True, ["--only", "pchome"], [], 0, ["old-coupang"], 0),
+    ):
+        path.write_text(json.dumps(previous), encoding="utf-8")
+        if available is not None:
+            credentials.write_text(
+                "COUPANG_ACCESS_KEY=test-access\nCOUPANG_SECRET_KEY="
+                + ("test-secret\n" if available else "\n"), encoding="utf-8"
+            )
+        fake = FakeClient(train_pages)
+        fake.coupang = list(responses)
+        output = StringIO()
+        with patch.dict(main.__globals__, {"DATA": path, "Client": lambda: fake}), \
+                patch.object(Path, "home", return_value=Path(directory)) as home, \
+                patch("sys.argv", ["fetch.py", *only]), redirect_stderr(output), redirect_stdout(output):
+            assert main() == status
+        if only == ["--only", "pchome"]:
+            home.assert_not_called()
+        saved = path.read_text(encoding="utf-8")
+        rows = [entry for entry in json.loads(saved)["items"] if entry["source"] == "酷澎"]
+        assert [entry["id"] for entry in rows] == ids
+        assert len(fake.signed_requests) == calls
+        for key in ("test-access", "test-secret", "CEA algorithm"):
+            assert key not in output.getvalue() and key not in saved
+        if ids == ["1", "3", "4"]:
+            assert rows[0]["url"] == onelink_url
+            assert [entry["orig"] for entry in rows] == [1995, 1699, 1699]
+            assert rows[1]["price"] == 1500.5
+            assert "tp1001" in output.getvalue() and "PLARAIL J-12 橋墩" in output.getvalue()
+            assert old_coupang["url"] not in output.getvalue()
+            assert len([url for url, _ in fake.requests if url.startswith(product_url)]) == len(route_pages) + 1
+print("通過：酷澎商品比價、查詢失敗保留、憑證保密及來源選擇")
