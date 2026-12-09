@@ -1,203 +1,181 @@
 {
-  "updated": "2026-12-09T20:05:06+08:00",
+  "updated": "2026-12-09T21:05:06+08:00",
   "items": [
     {
-      "id": "DEAS20-B900KD00X",
+      "id": "DEAS20-B900KO2X3",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA TOMICA REBORN 三菱 Pajero 車門可開 TM95656",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900KO2X3/000001_1794304634.jpg",
+      "price": 280,
+      "orig": 295,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900KO2X3"
+    },
+    {
+      "id": "DEAS20-B900IGQGW",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TOMICA Plarail 多美積木入門組 TW90261",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900IGQGW/000001_1742036752.jpg",
+      "price": 1230,
+      "orig": 1295,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900IGQGW"
+    },
+    {
+      "id": "DEAS20-B900JLQ94",
       "type": "car",
       "series": "Dream Tomica",
-      "name": "TOMICA Dream TOMICA 小熊學校巴士(藍) TM07456",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900KD00X/000001_1787285463.jpg",
-      "price": 237,
-      "orig": 250,
+      "name": "TOMICA Dream TOMICA 七龍珠-弗利沙飛船 TM95194 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900JLQ94/000001_1767274305.jpg",
+      "price": 332,
+      "orig": 350,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900KD00X"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900JLQ94"
     },
     {
-      "id": "DEAS20-B900JHFG7",
+      "id": "DEAS20-B900JTC98",
       "type": "car",
       "series": "Tomica",
-      "name": "TOMICA TOMICA CARS 玩具總動員-胡迪(標準版) DS99464 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900JHFG7/000001_1763719420.jpg",
-      "price": 237,
-      "orig": 250,
+      "name": "TOMICA TOMICA DT181 DS遊園列車-杯麵 DS99474",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900JTC98/000001_1773422979.jpg",
+      "price": 280,
+      "orig": 295,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900JHFG7"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900JTC98"
     },
     {
-      "id": "DEAS20-B900FHH2P",
+      "id": "DEAS20-B900B7AGS",
       "type": "car",
       "series": "Tomica Premium",
-      "name": "TOMICA PREMIUM 19 Lancia Stratos Rally TM86629 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900FHH2P/000001_1663088586.jpg",
+      "name": "TOMICA PREMIUM 21 豐田Soarer TM17046 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900B7AGS/000001_1616166328.jpg",
       "price": 237,
       "orig": 250,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900FHH2P"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900B7AGS"
     },
     {
-      "id": "DEAS20-B900GN0CI",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA 牧場車組 TM29768 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900GN0CI/000001_1693993651.jpg",
-      "price": 660,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900GN0CI"
-    },
-    {
-      "id": "DEAS20-B900GHC4T",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA NO.050 豐田NOAH TM050A6 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900GHC4T/000001_1689087611.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900GHC4T"
-    },
-    {
-      "id": "QFASGR-B9009T02Q",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA NO.075 鈴木HUSTLER TM075A 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/QFASGRB9009T02Q/000001_1550245324.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/QFASGR-B9009T02Q"
-    },
-    {
-      "id": "DEAS20-B900F7SBH",
+      "id": "DEAS20-B900KLDGX",
       "type": "car",
       "series": "Dream Tomica",
-      "name": "TOMICA DREAM SHOP 米奇老爺車_DS89946 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900F7SBH/000001_1655999496.jpg",
-      "price": 237,
-      "orig": 250,
+      "name": "TOMICA TOMICA Dream 麥森姊妹小汽車兩入組 TM07766 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900KLDGX/000001_1792322113.jpg",
+      "price": 375,
+      "orig": 395,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900F7SBH"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900KLDGX"
     },
     {
-      "id": "DEAS20-B900BP626",
+      "id": "DEAS20-B900HPK0U",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA TOMICA No.100 Lexus IS350F Sport 一般色 多美小汽車 TM100A7",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900HPK0U/000001_1722748609.jpg",
+      "price": 142,
+      "orig": 150,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900HPK0U"
+    },
+    {
+      "id": "DEAS20-B900GPE7U",
       "type": "car",
       "series": "Dream Tomica",
-      "name": "TOMICA Dream Hello Kitty 和服系列-紫 TM16684 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BP626/000001_1629822803.jpg",
+      "name": "TOMICA Chim chim 摩托車 DS86485 夢幻多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900GPE7U/000001_1696339288.jpg",
       "price": 237,
       "orig": 250,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BP626"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900GPE7U"
     },
     {
-      "id": "DEAS20-B900K1GN4",
+      "id": "QFASGR-B900AM550",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA CARS C-07 小紅_ DS79307多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/QFASGRB900AM550/000001_1587118295.jpg",
+      "price": 237,
+      "orig": 250,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/QFASGR-B900AM550"
+    },
+    {
+      "id": "DEAS20-B900BUEXZ",
       "type": "car",
       "series": "Tomica Premium",
-      "name": "TOMICA Premium 賽車 Denso Kobelc O Sard GR Supra TM07919 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900K1GN4/000001_1779444857.jpg",
-      "price": 427,
-      "orig": 450,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900K1GN4"
-    },
-    {
-      "id": "DEAS20-B900JHFFP",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA 金屬色跑車組 TM99135 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900JHFFP/000001_1763718885.jpg",
-      "price": 755,
-      "orig": 795,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900JHFFP"
-    },
-    {
-      "id": "DEAS20-B900I2UMH",
-      "type": "car",
-      "series": "Tomica Premium",
-      "name": "TOMICA PREMIUM25 豐田Corolla Levin 初回 紅盒 多美小汽車 TM93638",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900I2UMH/000001_1731645499.jpg",
+      "name": "TOMICA PREMIUM 04 日產 SKYLINE_TM13183 黑 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BUEXZ/000001_1633428338.jpg",
       "price": 237,
       "orig": 250,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900I2UMH"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BUEXZ"
     },
     {
-      "id": "QFASGR-B900AL98N",
+      "id": "DEAS20-B900BXLII",
       "type": "car",
       "series": "Tomica",
-      "name": "TOMICA 大英雄天團杯麵第二版_ DS82960 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/QFASGRB900AL98N/000001_1586019982.jpg",
+      "name": "TOMICA ANIA AL-16 牛龍_ AN89567 TAKARA TOMY 多美動物園",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BXLII/000001_1635608929.jpg",
+      "price": 256,
+      "orig": 270,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BXLII"
+    },
+    {
+      "id": "DEAS20-B900BU2T0",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA 三菱 HATO BUS 巴士 TM042A2 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BU2T0/000001_1633185649.jpg",
+      "price": 142,
+      "orig": 150,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BU2T0"
+    },
+    {
+      "id": "DEAS20-B900G4OVV",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA No.021 光岡Buddy TM021A6 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900G4OVV/000001_1678700913.jpg",
+      "price": 142,
+      "orig": 150,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900G4OVV"
+    },
+    {
+      "id": "DEAS20-B900I7T3U",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA CARS C-40 雷蒙 (公路巡警版) DS93979 多美小汽車多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900I7T3U/000001_1735484011.jpg",
       "price": 237,
       "orig": 250,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/QFASGR-B900AL98N"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900I7T3U"
     },
     {
-      "id": "DEAS20-B900B2XDQ",
+      "id": "DEAS20-B900BX8N0",
       "type": "car",
       "series": "Tomica",
-      "name": "TOMICA NO.026 豐田Crown_TM026A4 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900B2XDQ/000001_1609865393.jpg",
+      "name": "TOMICA No.100 鈴木 JIMMY JAF TM100A6 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BX8N0/000001_1635360189.jpg",
       "price": 142,
       "orig": 150,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900B2XDQ"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BX8N0"
     },
     {
-      "id": "DEAS20-B900C2GO7",
+      "id": "QFASGR-B900AQZFJ",
       "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA 緊急事件! 警車組 TM17054 多美小汽車 TAKARA TOMY",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900C2GO7/000001_1638892273.jpg",
-      "price": 660,
-      "orig": 695,
+      "series": "Dream Tomica",
+      "name": "TOMICA DREAM 147 大耳狗咖啡車TM88723 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/QFASGRB900AQZFJ/000001_1594041715.jpg",
+      "price": 185,
+      "orig": 195,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900C2GO7"
-    },
-    {
-      "id": "DEAS20-B900GLSYQ",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA No.008 日產SAKURA TM008A7 TAKARA TOMY 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900GLSYQ/000001_1692861394.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900GLSYQ"
-    },
-    {
-      "id": "DEAS20-B900GEHU5",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA No.115 本田FU655 Lucky TM115A6 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900GEHU5/000001_1686305116.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900GEHU5"
-    },
-    {
-      "id": "DEAS20-B900BU2QM",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA NO.23 日產NISSAN G-TR _TM023A5 多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900BU2QM/000001_1633183279.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900BU2QM"
-    },
-    {
-      "id": "DEAS20-B900HI60F",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA NO.019 豐田Priu 一般 多美小汽車_TM019A6",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900HI60F/000001_1716456588.jpg",
-      "price": 142,
-      "orig": 150,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900HI60F"
+      "url": "https://24h.pchome.com.tw/prod/QFASGR-B900AQZFJ"
     },
     {
       "id": "DEAS2N-A900CMAOZ",
@@ -255,17 +233,6 @@
       "url": "https://24h.pchome.com.tw/prod/DEASR1-B900K5GMY"
     },
     {
-      "id": "DEASR1-B900KLDII",
-      "type": "train",
-      "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 鐵道王國 JR九州限定-瑪利歐列車 TP07758 PLARAIL 多美火車",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900KLDII/000001_1792323741.jpg",
-      "price": 1876,
-      "orig": 1975,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDII"
-    },
-    {
       "id": "DEAS1V-A900JLADI",
       "type": "train",
       "series": "Plarail",
@@ -299,15 +266,26 @@
       "url": "https://24h.pchome.com.tw/prod/DEASR1-B900HR01I"
     },
     {
-      "id": "DEASR1-B900KLDIK",
+      "id": "DEASR1-B900KLDII",
       "type": "train",
       "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 京阪電車8000系 雙層車廂 TP07455 PLARAIL 多美火車",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900KLDIK/000001_1792324017.jpg",
-      "price": 755,
-      "orig": 795,
+      "name": "PLARAIL 鐵道王國 鐵道王國 JR九州限定-瑪利歐列車 TP07758 PLARAIL 多美火車",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900KLDII/000001_1792323741.jpg",
+      "price": 1876,
+      "orig": 1975,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDIK"
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDII"
+    },
+    {
+      "id": "DEAS1V-A900HJCFP",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
+      "price": 681,
+      "orig": 695,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
     },
     {
       "id": "DEASR1-B900KFXLY",
@@ -332,15 +310,26 @@
       "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KCB21"
     },
     {
-      "id": "DEASR1-B900K5GMV",
+      "id": "DEASR1-B900K5GL1",
       "type": "train",
       "series": "Plarail Real Class",
-      "name": "PLARAIL 鐵道王國 PLARAIL 多美火車 REAL CLASS 205系通勤電車(京濱東北線)TP09960",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900K5GMV/000001_1782387414.jpg",
+      "name": "PLARAIL 鐵道王國 PLARAIL 多美火車 REAL CLASS 113系近郊電車(関西線快速色)TP09604",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900K5GL1/000001_1782387162.jpg",
       "price": 2180,
       "orig": 2295,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900K5GMV"
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900K5GL1"
+    },
+    {
+      "id": "DEASR1-B900KLDIK",
+      "type": "train",
+      "series": "Plarail",
+      "name": "PLARAIL 鐵道王國 京阪電車8000系 雙層車廂 TP07455 PLARAIL 多美火車",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900KLDIK/000001_1792324017.jpg",
+      "price": 755,
+      "orig": 795,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDIK"
     },
     {
       "id": "DEASR1-B900KLDH2",
@@ -354,26 +343,15 @@
       "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDH2"
     },
     {
-      "id": "DEAS1V-A900HJCFP",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
-      "price": 681,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
-    },
-    {
-      "id": "DEASR1-B900K5GL1",
+      "id": "DEASR1-B900K5GMV",
       "type": "train",
       "series": "Plarail Real Class",
-      "name": "PLARAIL 鐵道王國 PLARAIL 多美火車 REAL CLASS 113系近郊電車(関西線快速色)TP09604",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900K5GL1/000001_1782387162.jpg",
+      "name": "PLARAIL 鐵道王國 PLARAIL 多美火車 REAL CLASS 205系通勤電車(京濱東北線)TP09960",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900K5GMV/000001_1782387414.jpg",
       "price": 2180,
       "orig": 2295,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900K5GL1"
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900K5GMV"
     },
     {
       "id": "DEASR1-B900KLDDB",
@@ -618,70 +596,59 @@
       "url": "https://24h.pchome.com.tw/prod/DEAS20-B900KK7LW"
     },
     {
-      "id": "DEAS20-B900DW83N",
+      "id": "DEAS20-B900HPIKA",
       "type": "car",
-      "series": "Dream Tomica",
-      "name": "TOMICA DT 160 屁屁偵探小汽車 TM18636 夢幻多美小汽車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS20B900DW83N/000001_1642756428.jpg",
-      "price": 185,
-      "orig": 195,
+      "series": "Tomica",
+      "name": "TOMICA NO.108日野消防車 TM108A 多美小汽車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS20B900HPIKA/000001_1722663047.jpg",
+      "price": 142,
+      "orig": 150,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900DW83N"
+      "url": "https://24h.pchome.com.tw/prod/DEAS20-B900HPIKA"
     },
     {
-      "id": "DEAS1V-A900BM8R5",
+      "id": "DEAS1V-A900JLAD1",
       "type": "train",
       "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 新幹線變形機器人Z 800 燕子號",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900BM8R5/000001_1627614717.jpg",
-      "price": 1445,
-      "orig": 1522,
+      "name": "funbox 麗嬰國際 PLARAIL 台北捷運動物園站遊戲組",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900JLAD1/000001_1772001512.jpg",
+      "price": 1358,
+      "orig": 1430,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900BM8R5"
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900JLAD1"
     },
     {
-      "id": "DEAS1V-A900JLAD6",
+      "id": "DEASR1-B900HPK6I",
+      "type": "train",
+      "series": "Plarail Real Class",
+      "name": "PLARAIL 鐵道王國 日本  REAL CLASS 201系通勤電車(JR西日本) TP91897",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900HPK6I/000001_1722765513.jpg",
+      "price": 2180,
+      "orig": 2295,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900HPK6I"
+    },
+    {
+      "id": "DEASR1-B900J0ML6",
       "type": "train",
       "series": "Plarail",
-      "name": "funbox 麗嬰國際 PLARAIL 新幹線變形機器人Z E5 Hayabusa 10th Anniversary",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900JLAD6/000001_1766743335.jpg",
+      "name": "PLARAIL 鐵道王國 日本  台鐵新自強號EMU3000豪華組 TP95676",
+      "img": "https://cs-a.ecimg.tw/items/DEASR1B900J0ML6/000001_1751966711.jpg",
       "price": 1614,
       "orig": 1699,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900JLAD6"
+      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900J0ML6"
     },
     {
-      "id": "DEASR1-B900GXY8Y",
+      "id": "DEAS1V-A900JLADJ",
       "type": "train",
       "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 日本   遙控火車-CROSS LINER 列車TP91526",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900GXY8Y/000001_1700758804.jpg",
-      "price": 1515,
-      "orig": 1595,
+      "name": "funbox 麗嬰國際 PLARAIL 新幹線變形機器人 變革世代 N700S 海鷗號",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900JLADJ/000001_1766743375.jpg",
+      "price": 905,
+      "orig": 953,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900GXY8Y"
-    },
-    {
-      "id": "DEAS1V-A900JLAD5",
-      "type": "train",
-      "series": "Plarail",
-      "name": "funbox 麗嬰國際 PLARAIL 新幹線變形機器人 變革世代 500 回聲號",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900JLAD5/000001_1766743386.jpg",
-      "price": 1187,
-      "orig": 1250,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900JLAD5"
-    },
-    {
-      "id": "DEASR1-B900FOY2R",
-      "type": "train",
-      "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 日本 豪華20種變化軌道組_TP90128 公司貨 TAKARA TOMY",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900FOY2R/000001_1666864783.jpg",
-      "price": 1895,
-      "orig": 1995,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900FOY2R"
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900JLADJ"
     },
     {
       "id": "DEASR1-B900HBY7U",
@@ -693,28 +660,6 @@
       "orig": 795,
       "source": "PChome",
       "url": "https://24h.pchome.com.tw/prod/DEASR1-B900HBY7U"
-    },
-    {
-      "id": "DEASR1-B900KLDH1",
-      "type": "train",
-      "series": "Plarail Real Class",
-      "name": "PLARAIL 鐵道王國 鐡道王國 REAL CLASS 185系特急電車 TP19460",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900KLDH1/000001_1792322801.jpg",
-      "price": 2180,
-      "orig": 2295,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900KLDH1"
-    },
-    {
-      "id": "DEASR1-B900H5OQX",
-      "type": "train",
-      "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 日本  丸龜製麵遊戲組 TP90493 多美火車 TAKARA TOMY公司貨",
-      "img": "https://cs-a.ecimg.tw/items/DEASR1B900H5OQX/000001_1707238737.jpg",
-      "price": 1895,
-      "orig": 1995,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEASR1-B900H5OQX"
     },
     {
       "id": "tm08972",
