@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-16T09:05:03+08:00",
+  "updated": "2026-12-16T09:10:55+08:00",
   "items": [
-    {
-      "id": "DEAS1V-A900HJCFP",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
-      "price": 681,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
-    },
     {
       "id": "tm08972",
       "type": "car",
@@ -343,6 +332,17 @@
       "url": "https://shop.funbox.com.tw/products/tw08935"
     },
     {
+      "id": "tw18912",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA 聖誕驚喜月曆(2026)",
+      "img": "https://cdn-general.cybassets.com/media/W1siZiIsIjExMTE0L3Byb2R1Y3RzLzc0ODU1NjMxLzExMTE0LXByb2R1Y3QtcGhvdG8tMjAyNjEyMTUtNzMtMnBpajB2Xzk0YjJiZjBmYzUzNWNjNjMwMzlkLmpwZWciXSxbInAiLCJ0aHVtYiIsIjQ4MHg0ODAiXV0.jpeg?sha=9de2f5359c6b23af",
+      "price": 1299,
+      "orig": 1495,
+      "source": "funbox",
+      "url": "https://shop.funbox.com.tw/products/tw18912"
+    },
+    {
       "id": "tw20957",
       "type": "train",
       "series": "Plarail",
@@ -497,389 +497,334 @@
       "url": "https://shop.funbox.com.tw/products/tw99652"
     },
     {
-      "id": "681991535968275",
+      "id": "681728670466093",
       "type": "train",
       "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 R-23 自由彎軌 TP72346",
-      "img": "https://ads-partners.tw.coupang.com/image1/o-yB_5lvHuZLVOVNo9vfbOsxrR4VKuz6f3nfssfwNv-3xdHZvxU1j43YK2KsaU-lLmBOfBaPfRVknoXRCq9OgrJ5QMU2Ca00ndyOJYKHo8aCcx_ozdo_nG9-ZOaRBfDp4yniGuG6D8CPLRA8MW1f0oKVnfA6jGp75qvFiawZFG0fbH00lToZGvxVR8C0xoMKmz5CxE9LOZ7_L-ZXVy72fmlvTfcp1C8qv5suC5MFrTy1gjrRZaeP3jwRq7yJ80El4amoN320PmkonVzahJuShO0Y3-AdrWBf4SPqC1Og0QZJmatBVCcSa_PpSm47CpOdtPDxEkI9o5PWCMzPdokxKJDuLg==",
-      "price": 179.0,
-      "orig": 220,
+      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 S-11 新有聲N700系 TP81174",
+      "img": "https://ads-partners.tw.coupang.com/image1/Pf-xDOCY-VZ3UPV8PW0hm4jgban2cnTsbzgcFh8BqDO0jNo8uKdEX0kmXaoKS_Ko4EFjQzTa6IgsYoKTdxkn2AHSb7Gdar_USQZj3m_uo0kU4UFxQXgiTL0yWsWqd4EcZYtlQBhXEssubvdTIiJ9r--4kute69Bm1rTDQzy6W98sOZSr2R_GeWcm_Y2pBHbdq5VQvy58pGxcgyoS1HrUDI0A1kjzrqmmqle1O5bt6dQrN_x0KXWem9bobi57HZ_EbAL4W00QKDDqO0RK9LmKEN02Jo7pg7N5O_vx-h1g4MgW-58B90uUuOhUgSIpkTR0zQGprgkeqgB_ok-FYvCIzCsrqGg=",
+      "price": 748.0,
+      "orig": 850,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-8397d2cd97ccf952&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535968275%26itemId%3D681991535886357%26vendorItemId%3D681991535968259&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535968275%26itemId%3D681991535886357%26vendorItemId%3D681991535968259%26traceid%3DV0-153-8397d2cd97ccf952%26requestId%3D20261215093754474021123502%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-9605aa7418793290&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681728670466093%26itemId%3D681728670449709%26vendorItemId%3D681728670564383&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681728670466093%26itemId%3D681728670449709%26vendorItemId%3D681728670564383%26traceid%3DV0-153-9605aa7418793290%26requestId%3D20261216093728879153084675%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
     },
     {
       "id": "681991535886353",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 N'EX成田特快 6節車廂 TP95385",
-      "img": "https://ads-partners.tw.coupang.com/image1/ILgbzw1q6jVtzE7zICq9tuNGVfPTAucGLAptk2BTAvGQwhbkpUUZPMny6WHp63-DTxZBsQaj3XijPABSiHBA7GwiD8ybbtfgIDchvusWHVs1a3YfIGyjo020kvm_GbMAMPMN__Wh3c6kBhTlHPJmWhV_kC3R1KeBoA_vQ3MrdWl9_m_49ls0tz-kP_DXmx33eylFyzJ2O5F133uL5N3OVc6nVyQ5PwFmLsFx3DjojZ65kia6q-EILK4gfJtdqh6n4m1xKBNMfsdj-odV6pwLAiwg0ts5fI1XJ1nlfXY_yWGdoX5Y8T8Dq38hlB0QjLIqr0ntuvjn0X7dU6HN-04LuiqzNg==",
+      "img": "https://ads-partners.tw.coupang.com/image1/mNqz_vx19XYcSg0dmJr1eJMHFm-EzwATuQV9lnKuVNNy_rPdr1I4ASl7PmUXhfMOuDnQvOXtF_KLKahu01rjBArDwmIzSlNAdcwptfyynAwuWjaCTYHpvFybK8mHd4t100XHwxC8yiySh5pE1cM9Qn09gfXapQC4pFvEr4xBviUOinyeKrKAtVvh_S4RZvvWtpPd456Nx20ETWdB1i0ZmJ9xi7LX_alWxL50MRpy9TlE223zZwHJShfDBNpVHCmo4BEG0XUR2YfR26tsYmkRUoe6bTD0QLoW1FQf0FeEwq4Eh1HlVWhIAGPtyelkXnkQyUjOtFy3Hi4x6h5-2Nn2YkPVWMc=",
       "price": 1116.0,
       "orig": 1395,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-a988f0e57c98d73d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535886353%26itemId%3D681991535869968%26vendorItemId%3D681991535984640&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535886353%26itemId%3D681991535869968%26vendorItemId%3D681991535984640%26traceid%3DV0-153-a988f0e57c98d73d%26requestId%3D20261215093754474021123502%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-a988f0e57c98d73d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535886353%26itemId%3D681991535869968%26vendorItemId%3D681991535984640&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535886353%26itemId%3D681991535869968%26vendorItemId%3D681991535984640%26traceid%3DV0-153-a988f0e57c98d73d%26requestId%3D20261216093728879153084675%26token%3D31850C%257CGM%26pt%3D0%26slot%3D4&vtm_channel=open_search"
     },
     {
-      "id": "681728670466093",
+      "id": "681991535968275",
       "type": "train",
       "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 S-11 新有聲N700系 TP81174",
-      "img": "https://ads-partners.tw.coupang.com/image1/Qllsx9v9vVtsukt0QjgbeGa_akoliueJEfcI-A1k_oTG-D3F-JeNUrioNUM2LAtLx3dA5emRbiM8iETXBQOrdMi1XaAzq68zXGwFrgsf25-AgWSnhF5OJQsOS2AybPGXYBvVq8C9IrXykXnwkWFCb7GUthW9qhXBh2TEu2mJkvoyk_x1zLY2JboDSvLlkmSnVh2bF24edwCT5ch0NERl-SSDcep7XGx4MaweeIMklnaLjhz9tv1qiHVSShS1kqsdyje-EdVHnIgO85rROMHHc-1NDcgJCFpsChgKuylpN9k4u2vjnjU_bScac3ZyU6tXo34GeKBf-QBDo66pIaAf8j6cGfOb",
-      "price": 748.0,
-      "orig": 850,
+      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 R-23 自由彎軌 TP72346",
+      "img": "https://ads-partners.tw.coupang.com/image1/nZ8Tia7GIsjD5QVsnVuNf_fUt2cAW-imHw5cTHiKQtBFPubdPQs5IiOcel_ALsUnZ893b1JhAPOn0yXDQKjPZh62dHcT2GvUNxHp6JRi9mLgkEnNrV-_8nN0xNz-1XFFU6YQHB-MuR8PXOPE3-egbzZTzvfxRrU8MzykhUWCK2uKqNF2Mre2sl37U_dLn3t4j0IfcXczYMJ-osY8jT0AbA9rQrCyYN3gZE7E43RSWpEyMjblf21Q-EnhUPQS8y4hd8JzJXWl5cLtfzoWoX7BzM_oYhuH2gFdJ4n0hAfxZXjc5FFZv4G6xNcZUKRA-5Xu-5Oa07hvOhpvrjzzoYJ3oezQBMo=",
+      "price": 169.0,
+      "orig": 220,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-9605aa7418793290&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681728670466093%26itemId%3D681728670449709%26vendorItemId%3D681728670564383&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681728670466093%26itemId%3D681728670449709%26vendorItemId%3D681728670564383%26traceid%3DV0-153-9605aa7418793290%26requestId%3D20261215093754474021123502%26token%3D31850C%257CGM%26pt%3D0%26slot%3D10&vtm_channel=open_search"
-    },
-    {
-      "id": "681995025547293",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 S-57狗狗特快車 TP91981",
-      "img": "https://ads-partners.tw.coupang.com/image1/3D-J2ozi7Q455CeT3MxxS5jg68Hbolnb9esvxmVBGPNSP9dX9Q39dc9Vw65aXnDYnQ8kKKD-YrbsMlJADadJX0HHDOKFG2kLQpguv1_hqSkOTTtUU55eOfe1cOKnIVaWvwllU5rtdK8-hxsZkdqWku0bJgnE4Y1jMvHZkF6rUpozUv0CA5LXPrucO5s-AmoV-Cyv__Xndx5oyKBGZzd7_8QtVKQseYJJv_COpMCkwCBkhhD-wkcG3QTAvGdwrMjYMCKYMNZR_BKf_zP-B_1qbjdD2MvCGfmzkE_kXAoRho9NG67PvLNqQDnf3qT7N0yS8DSEKoAh8FaH6fO7ZPFqaCkl8TpQ",
-      "price": 579,
-      "orig": 795,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-b1695aa45fdf5ede&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681995025547293%26itemId%3D681995025547294%26vendorItemId%3D681995025563660&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681995025547293%26itemId%3D681995025547294%26vendorItemId%3D681995025563660%26traceid%3DV0-153-b1695aa45fdf5ede%26requestId%3D20261215093757087021123517%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
-    },
-    {
-      "id": "681995025645605",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 S-65 名鉄6500系 TP08933",
-      "img": "https://ads-partners.tw.coupang.com/image1/BAZJo_B4aP9QD4zKBFUNryMRol7p-SspxnoSVOWumCthrkvY8nJAUHGpzsgRVKuxC9pJH1r5_LNx2SiYo5LoJjCMIy7gcWGKdZSnWfosvYNx-VKIUE9lKEg7Ltv7C-okzDFbFdMjWw1cT_DzjGQk4yDoDHtGw0MhHlV13mz03zUmWALEKyQFTQYhTs3ZxwXeExYay_wot-F70cX8_1bw0vLsMp5iodJj7dvSXljlrLr02Bcq0Rk80SslN5kfUkSm9UHphg8Vh9y3PIaK3Q92adNgav7ulz4v1hpkhW05xl14LPNPU_t19npVLGjMTJUNnJ0VQ3GYoajkNcZwAZzAgp79Qg==",
-      "price": 675.0,
-      "orig": 795,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-2d9f19e13e848466&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681995025645605%26itemId%3D681995025530917%26vendorItemId%3D681995025547286&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681995025645605%26itemId%3D681995025530917%26vendorItemId%3D681995025547286%26traceid%3DV0-153-2d9f19e13e848466%26requestId%3D20261215093757087021123517%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
-    },
-    {
-      "id": "682009034637369",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 侏儸紀世界火車 TP98214",
-      "img": "https://ads-partners.tw.coupang.com/image1/UvqksdL9Gv83jlNYUij5lXtNYRzVnriGXIdj1_aZSlI7kMcTED2K4jk26l8hunayGFeGZQ99WQS-s77NvGsB1evMQfj-kY6KaZ79jRTFfnlGYcYKr4iskwCXBFib1Fv4_zHdyvnRxG5-GA9fGa3Zw8PWCJ6irdO8togrjCOj0jiRrRdeIYblVcYiP3KURt8Ra2VRCFkJTrYZTqQYVs-aHFniny850lvOTVvyzK6AVR0wFI9_uRGv-lH7J5XTzQMNgZKtFYSUk2kXfNv5mae3GKiANnEtxwNslDQVfvNpmjZzR5wTYOoPUhAhNvSf_q0YT_MYy7QWi4Ussvto",
-      "price": 1270.0,
-      "orig": 1495,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-ad5f12b45fb67123&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682009034637369%26itemId%3D682009034539067%26vendorItemId%3D682009034604585&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682009034637369%26itemId%3D682009034539067%26vendorItemId%3D682009034604585%26traceid%3DV0-153-ad5f12b45fb67123%26requestId%3D20261215093757087021123517%26token%3D31850C%257CGM%26pt%3D0%26slot%3D3&vtm_channel=open_search"
-    },
-    {
-      "id": "567128214175747",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車限定豪華組 2025 TP94680",
-      "img": "https://ads-partners.tw.coupang.com/image1/4n3-6gboUrDa80Xk4oHGFgeZ8TCA3bl-ZDHusRsobQUX66wEotfZ5y4O4gTD_6kAU74OTRX3c4bSJPLQiuW2xB1fZpYxYTDMBUtOAaSUEVOH0egI65wVv5N1oWw7rypa5s8GcbkMUstXBjCKz-G6FzdhJ8VMoi8A7kHXlvpVeqXt_O6tgdd1dVT2VLuvv-Fxj_-jUjfeFrhFkl4xhtS4Z_ZdiWi4ksiHj3WmKlTPlDLF-L0_Dpm3iV9XqMJSqrBB-Qso4GnZEq6DJQkJCZGfdTHEBcYWNYAtZB8VnEfSy4aQzBeWQZLx6yYCgJyPpESQXBuCOsXj9At5CsLPalss87uWeQz2HXb56ScROw==",
-      "price": 1444.0,
-      "orig": 1995,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-94d66be14a1807a5&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D567128214175747%26itemId%3D567128214175748%26vendorItemId%3D567128214110210&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D567128214175747%26itemId%3D567128214175748%26vendorItemId%3D567128214110210%26traceid%3DV0-153-94d66be14a1807a5%26requestId%3D20261215093757087021123517%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
-    },
-    {
-      "id": "681745150001175",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 103系通勤電車 京琦線 TP99394",
-      "img": "https://ads-partners.tw.coupang.com/image1/k8RSnxQQ27qf0-a6k8Lq15kmY9HdBFSfLIUUo811ziBqp4EpjMe00vvMMfWNrjBboTNDCvqt9WPuBr3lbKMsnqkI_xl7ElwS0e3Abrl_IFPxEy_yHRTNZduEo0PdB-O5Up9zjFOpzt-Io25h7pIF4NNMmyt4wBsqXxgpd79qc1tvNlmtIw5K1MfQ30wWZq7ZtTgt4OVOwq-Kiul1kuQGtTiXbGWY_z65pO4ZVb7Cb8QpbBm7qJlqgQjR24Rj_vPsM5RVV9vM86kADF3JAm2FMAizxkNYzZmmGehmkZVweJWBods1dfgtK9o7XOVYQ2M-sEFfaGC3blsfcbYpHQ==",
-      "price": 675.0,
-      "orig": 795,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-51c00f646d64dac2&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681745150001175%26itemId%3D681745149902873%26vendorItemId%3D681745149968391&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681745150001175%26itemId%3D681745149902873%26vendorItemId%3D681745149968391%26traceid%3DV0-153-51c00f646d64dac2%26requestId%3D20261215093757087021123517%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
-    },
-    {
-      "id": "681745149968411",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-20 汽車平交道 TP88691",
-      "img": "https://ads-partners.tw.coupang.com/image1/_yC_cGaoFVparqAt_xTIgTcXsS-aDovJK63FuDP3IDr-mWx9GEC_AsHiaNioygl0_8tjGFc6iwHTwGTbZNXmZcCNKgMBvQOqaDHGVVfJ74S4KdpIcaskYPXtH9oredlFh2T6eDX_VLDcdDUqgPkQ83R4IpWRFPheWJIoco7qD0nnTJsf3sFMUjOem2zjDeQzf0W44GwX9tYOzc_yQD9F0-l4UT-GZqkd_a2DWtjBbrAxlBEoUMawqxCyfx8ToKztC7b1m7Tb4EzMrwR-G2iuauQcHP4uO4PuLLD2BUOFFl8Q7-EGHPc1gTuNum2WSJcRe9aYV6UaC8wVbE7m",
-      "price": 865,
-      "orig": 895,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7909c7b87305fb76&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681745149968411%26itemId%3D681745149968412%26vendorItemId%3D681745149984777&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681745149968411%26itemId%3D681745149968412%26vendorItemId%3D681745149984777%26traceid%3DV0-153-7909c7b87305fb76%26requestId%3D20261215093759795019464074%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-8397d2cd97ccf952&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535968275%26itemId%3D681991535886357%26vendorItemId%3D681991535968259&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535968275%26itemId%3D681991535886357%26vendorItemId%3D681991535968259%26traceid%3DV0-153-8397d2cd97ccf952%26requestId%3D20261216093728879153084675%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
     },
     {
       "id": "474007602184200",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 R-10圓形軌 TP55190",
-      "img": "https://ads-partners.tw.coupang.com/image1/IzqP4aPHzGRxFIgXIzv4PgzACyCJGbkatGapALDvxB0L5zzuNgOwfdnfYh2YA0G_cCKVx3qVubIYi7aBfo_lbud6t3uGptLrZOW4UKv3uw_LNX3pb2SNKgtoIscYNX7osWny-CenfHI9USJStdjrgJjvF4QlYL9KA0fuIs5lTzmRr6EZExxqXGMXs0Lu-_eKhzwOYeFpcJoCZ4GRzE2YjXrQL48YekQl92LHxeld_9Adnox3jdiDo2zYKclu6rZdwviv2mVVQYmDBJRCNcwmihcNpWXx32m7JeOyHfT_Z8ErAKII4nE2_WFsDf-5wwsrNN7V-gRi6hZShFZfC0hKm13Iug==",
+      "img": "https://ads-partners.tw.coupang.com/image1/Fb9BIWujOUipLnjgFUyw6eSzua4HqWwU7akVre5YMxxzSJkejw_213Y--ykkqdGljU3gCarb_LKEG7R7ob9F8ypgIm6XRPg8lCgSIQ_oNyrCSpehQIuwlNGx8tilbcfQ2lMQbh0XTrECV3g5T7ysNmAJM2hATW1u80p3jXTOyHaWBgLqX51IRMSlXGRqFZevrfIN2qUC4ya2kFrTEQRAnfoEQQVw1a04m_VGbfStCyyNwGO0yfg4Ael65krdF25FpurNPhqJQO_Evx_Meak8HluRAYpdl1aX5jTXKT0wgx4M1ZeRcq1Y9A6s1XXmtFLJ2Zu5CaoCzIeNuJ_TG9h_3aVQyQjw",
       "price": 170.0,
       "orig": 195,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-c134a1b91408b180&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007602184200%26itemId%3D474007602151433%26vendorItemId%3D474007602184198&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007602184200%26itemId%3D474007602151433%26vendorItemId%3D474007602184198%26traceid%3DV0-153-c134a1b91408b180%26requestId%3D20261215093805128019464105%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-c134a1b91408b180&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007602184200%26itemId%3D474007602151433%26vendorItemId%3D474007602184198&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007602184200%26itemId%3D474007602151433%26vendorItemId%3D474007602184198%26traceid%3DV0-153-c134a1b91408b180%26requestId%3D20261216093739075153084728%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
     },
     {
       "id": "488580501635076",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 複線橋墩6個 J-22 軌道配件組",
-      "img": "https://ads-partners.tw.coupang.com/image1/_wgi_XteZD5-ZeVo_7saW2OKjmj2fpd9KOom-rZtG5FIFw2gQfNudPuI_WJdnvAQCBNT5r4hrjyubMUtYOQKcAVAtS6hHXlPTIhBntKX0LjO2K4RFsNyuaoZcdoX_VCeTBPkCu1wWSJHzXQyZ2lruAQGIa5su7TdajR6_v_-2PIQr2Ng81cit_o4HHCOshU3MJnK0HExVB2UPDPCmc2JAYGfuGoEYD9LMYhM_wL7N4Vo1I90ZKEo4O5ODHKc0gG4DCU4CjC32C6RpuuBeuu4SyBmmd4Ova2_1RFz92EDE9DYvkWK-vCyuXMG3DR9O5al7YZpHpz4xVqgxmCpSL_JJFRYseo=",
-      "price": 271.0,
+      "img": "https://ads-partners.tw.coupang.com/image1/n0qd-x-JuzHqRBsFn-harYbXq3hJ1Up49J0xFwPx-eJXeh9iGMZCAtsRIXDnehZ2OKVD9lyJ_hBlDrCTVXV3BaXPh5W-y0WOvMKVYfPFaqRm2uVXwJCXdyn5fxfbz1zEYkUFb5HQF5B-GItuchARoSi7CH-nd_-Z0FT794OIp405ZVhRP9A_uhhsb9xTFxTtWhE6K8SjlPhQ5AQiUzzEnW1wkp7q5Joh9xcaG7P3K2i9-HVeCD58biOJdRXhtWmm0PWyZgQvZabL9tzGrwu-nq_8YFRuoqHtglD09mNN_1CsoRg7kvbsHpAN9D_5c9lxFjMo9_Se6_k_6LPNBrEWpLrDitQ=",
+      "price": 271,
       "orig": 295,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-1ce3b3e0638bf3a4&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D488580501635076%26itemId%3D488580501716995%26vendorItemId%3D488580501700610&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D488580501635076%26itemId%3D488580501716995%26vendorItemId%3D488580501700610%26traceid%3DV0-153-1ce3b3e0638bf3a4%26requestId%3D20261215093805128019464105%26token%3D31850C%257CGM%26pt%3D0%26slot%3D3&vtm_channel=open_search"
-    },
-    {
-      "id": "474007627333638",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 R-04複線直軌",
-      "img": "https://ads-partners.tw.coupang.com/image1/-rbQD1q1zl2ua5Zw-nwIpaO__vTtFQ1Ce04ldnU274lB-87VtrQuLzpLkHIqoP-Bx9JE1amDkod1Z11SVcTnoDHI3GbIDn7AyJL2yCYMrX39w0r5L3J-zvuX1C6Lzbpe1Swgu8baYxCTKnwI6J-v9zptvSIH0N4ekyyuzlHVsHNSSWR1kuocYrTcPkeqs_2Vw6R4VaAoscmShlCYr1EadkBHomPur1P6AH_1lE4pPcPe1DH7-TVU-xhLkOHLf3CxQ27fr34swbXPvAMh55K2_cNRuOqRC6qzqRL44yG8fLsdV3eRczuOcv7gr6MPrQz69Wmpshyf1YpL3hDQ0ctdOvDWlA==",
-      "price": 227.0,
-      "orig": 250,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-25d737cf3de2ecfc&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007627333638%26itemId%3D474007627300870%26vendorItemId%3D474007627300868&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007627333638%26itemId%3D474007627300870%26vendorItemId%3D474007627300868%26traceid%3DV0-153-25d737cf3de2ecfc%26requestId%3D20261215093805128019464105%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-1ce3b3e0638bf3a4&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D488580501635076%26itemId%3D488580501716995%26vendorItemId%3D488580501700610&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D488580501635076%26itemId%3D488580501716995%26vendorItemId%3D488580501700610%26traceid%3DV0-153-1ce3b3e0638bf3a4%26requestId%3D20261216093739075153084728%26token%3D31850C%257CGM%26pt%3D0%26slot%3D3&vtm_channel=open_search"
     },
     {
       "id": "682008074108980",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 上野車站大場景 TP99399",
-      "img": "https://ads-partners.tw.coupang.com/image1/FRZDgLuW0ofSwuTKFbWMRA3R3gq2H4feU6dqhidO6kTLVRH6Xar5frVxyvR-b0bqQVJf8yMfFb91yh_-IQgZAFMyXmUKJDFn_YwKvYkHDa5YCAv1balQz5bmYnf-j9G48zD-08lzgEW1_a73MGA0oYCEkgrUy8tA5B6WDgN81efurXNHp7iHnl7ZV-y96e161ZquJFH8_z3mDqjMavvCKxdqYYEOJsB7dtRIC7whcCrTYWxg5Kgm3MXyONUFuVbYGzr0r0rWhEyJAOUz2eXA2FFQQxNhpn-pUlXjVx2Ccsxt03G6AmLdtH3NmwMJv3aN8Rld_dFi_mVsbwENkqNsXXb-",
+      "img": "https://ads-partners.tw.coupang.com/image1/hA5P4d3wpkArzmrOhE5R5o4ZBlSalYCjytUGvLnljO6J40UJsTHUhI5r7A4fSvV1jVYPWRCV5oig9SAl6ZimtyigFqbmnw9lCnDRtdqtJO2DwJEDZdxGs9xQ1mDyFgDEE0nVooPlVHJvB5zXy4FIJdgUALcbDSvVE5cadcgmgtCpdeOqh0fiRyUiIdSmkO9J0uLrZiJ68qH8YVTraxAmS3G5XedBjvakQ513dgQhb2BkR-ZrgntGV4__JXt_cXgnsYK_OWAhvKFwt2Us_0xBhDUEupmXoJUehTMxUIEkC4viJhWYXqdT2Jnu_kK54Qe0z0N92Axwm_H_FsiIv54xioqLgnY=",
       "price": 965.0,
       "orig": 995,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-695000d714be476f&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682008074108980%26itemId%3D682008074010682%26vendorItemId%3D682008074043430&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682008074108980%26itemId%3D682008074010682%26vendorItemId%3D682008074043430%26traceid%3DV0-153-695000d714be476f%26requestId%3D20261215093807753021123572%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
-    },
-    {
-      "id": "626362536460487",
-      "type": "train",
-      "series": "Plarail",
-      "name": "PLARAIL 鐵道王國 東京車站大場景 TP94548",
-      "img": "https://ads-partners.tw.coupang.com/image1/s2onZ1wOwgyoEFTksxGsxeU59Z0frEwHj2Kl5JNJvuk20Nqe4_IxdQ3dMypa-ORCBakJ9VKy_Rth1hXfzzsw3hx4dDUy7spJCvpt21mJf9nMjKVj_NTf4fDqV39cOlUY6icifmkB9shS44kRhFNndhACpzDMGDA2QchGpRwfeQHRs0eA94M-8sftwVMeV4uRfaZSZaUbMVwecB6CgaqybPdmUOOUQMxLE98dm4JBD4OdKBRP-Nklg-1_eCC9tMAwYT9uNMchksCcrVjkl9ovh12HUMS44wEmrQyo8YLG-T-GAlSeCWattrKVftSLGyds7qyFKshoMz_IDFd1n1h6XZis-bMVa74ofRIQBIhPzGeHuvSGvA==",
-      "price": 799.0,
-      "orig": 995,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-34eeadaa1f2bce3d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D626362536460487%26itemId%3D626362536444105%26vendorItemId%3D626362536460416&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D626362536460487%26itemId%3D626362536444105%26vendorItemId%3D626362536460416%26traceid%3DV0-153-34eeadaa1f2bce3d%26requestId%3D20261215093807753021123572%26token%3D31850C%257CGM%26pt%3D0%26slot%3D10&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-695000d714be476f&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682008074108980%26itemId%3D682008074010682%26vendorItemId%3D682008074043430&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682008074108980%26itemId%3D682008074010682%26vendorItemId%3D682008074043430%26traceid%3DV0-153-695000d714be476f%26requestId%3D20261216093741617153084743%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
     },
     {
       "id": "682008078237704",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-27 Plakids 平交道 TP98269",
-      "img": "https://ads-partners.tw.coupang.com/image1/wP-Ls3IuD4snT4WgwN3xkJEIItZPShyKrTUry_hvhdzxTXJa-uEtcsPmMeLqEmjpe_xCJM8gOOTUZis-TaV9aqjNm6HacEiqm6iG9MF_Om_bFdw72rhmRAQx2oIihenW1TffIvvsi0E4bRQ0s8Up6MVznYaTLOBfWSfXmKGxcETNgski4EBzQty_UCOFb3nNwJRzpY9_KreYrhJrzrPjbe9ONTLkHYliWTa81XCBJmJI0slLZw2JJAXL-cjTw43lAyNtKsDb0jB_fCaKceJekuB_wNd4laiAhNEZ0y7px8V4v8dCwKUFA-nJwUUXOhzjGwXGhv9FmxdkT1qXVmXHImChfg==",
+      "img": "https://ads-partners.tw.coupang.com/image1/2YUqnyL9wfuWXdh92QH-lEN88jbdknfy5JTu13PC8OSXWgKM5aghLjJ6CkulUjvRP4ogAO85kMAPpG3351_4DIuZmDa6wKY9Qjk4cTW00EmT2UPcbk_fPlkte1EMMFvnrWgSfBugUpGdCw2I-95wxpsdofNMjUj_JszdOpaJRYVdNqoQmk4zvs2pEASBEwAOR6GCtfYhVKfRTTQ2ee-E30zF8bpP5Ywu766KVIRZb8FpeSx-AfIDcFwSd6LGQWY52reKSl7PuPP1-ilUo3BK1XrSZJThr3UT2pEvQIhthrGjuCNiE_P3nIpowPdA960xoNogLo55fkEApr41Gde9aVaX-g==",
       "price": 456,
       "orig": 495,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-dde81d37c31efd07&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682008078237704%26itemId%3D682008078204937%26vendorItemId%3D682008074043453&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682008078237704%26itemId%3D682008078204937%26vendorItemId%3D682008074043453%26traceid%3DV0-153-dde81d37c31efd07%26requestId%3D20261215093810402130774149%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-dde81d37c31efd07&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682008078237704%26itemId%3D682008078204937%26vendorItemId%3D682008074043453&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682008078237704%26itemId%3D682008078204937%26vendorItemId%3D682008074043453%26traceid%3DV0-153-dde81d37c31efd07%26requestId%3D20261216093744173021125996%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
+    },
+    {
+      "id": "681745149968411",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-20 汽車平交道 TP88691",
+      "img": "https://ads-partners.tw.coupang.com/image1/yHTWqeLMPZhHyMdnyInrjGflwANg3dX3cN_V6augLs_Y0jGfY6LIiFB5Ep6B7rUG08LseS_jhoWHVHZCAAxyGVKvk8Avl6A0VYNxPxjr2g-CtjzVWCtImUWKFLgjraCRGd6XGcOyJ28rwjK0lpnLpHHl074Q4mSbyIDcVd5G6Wo4MhWu-ZhAGuVhSp4mL5A-mk3YsUZo6n2aUHQtN3052v83OVb5ldMeEGl41R4ojJAXHnKfVXD1TD6yU63hVVs5YpuWX1m8R-nkg1aXMd623wUcw8ZA-xavVA8NDoaQflApkZhO939atTNmevY2ShY5CcSV8eHmgtxEsW4=",
+      "price": 865,
+      "orig": 895,
+      "source": "酷澎",
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7909c7b87305fb76&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681745149968411%26itemId%3D681745149968412%26vendorItemId%3D681745149984777&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681745149968411%26itemId%3D681745149968412%26vendorItemId%3D681745149984777%26traceid%3DV0-153-7909c7b87305fb76%26requestId%3D20261216093744173021125996%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
     },
     {
       "id": "682009034522686",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-27 兒童平交道組 TP53258",
-      "img": "https://ads-partners.tw.coupang.com/image1/cSpam3GuuQvxWMkmcYssa6-4ljF49uypyirmexUwUov2ozcqz9XHmpLcszRRnm-jWeHduD7O034l4X1OJZqh_9WooP2ULblVuC4hqluOnrUVbiQS9vlwj_YhOA-MukIhjL-eUw6-j6c5S9EWf1hWbzi4UbtsxguSC6rCxk8JzB3NS4NJGjtUinmMdlUQ6e4dtV303A3mcciTD_h4CUdYIqHhmCRApCMAbkT_-mti3F29IepPntMF7F66AwVWaCuMukHIkMh8ERvR67DoDDjpL8Ta5eah2iEvSarI0DaM2KfdYH40nZ6e4JGdC86FK7lFadJjbNnD7eMCnNpI-ef-IVIo",
+      "img": "https://ads-partners.tw.coupang.com/image1/QS0BR-tEH8UDQvYYQTArhB_WxBeNrhRVTwa3u-ykXUNJnSI5tY-_8nuXUYxZ8a9EnvrFmvaDRnm9krd1hYWZi-O7FrKfavMtsvMDhwbRQAGZFiKqCWweiRmqLqaTKl94OJzEmo6mdVDJpjtNo4dTonP6IUxBx-kV75nKNM0GapufkHRGTce3LRi-c7vr1DaPysqxhB9JLkUg0I_ts-jl5I6wW5__2yZEs7TAVpD9HnhwHbwBIm8oQ7GHdEzjbqNYTwP-G4eFQuidDush4h4EhOyRrGSmn_kvsuceCv5WTccFtTm8bFCzXXy6TuYaTjp6NQ5ZZNU2g5b687BGmufr9JLjQ7w=",
       "price": 499.0,
       "orig": 595,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0e7ea981b52e0c42&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682009034522686%26itemId%3D682009034539069%26vendorItemId%3D682009034522671&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682009034522686%26itemId%3D682009034539069%26vendorItemId%3D682009034522671%26traceid%3DV0-153-0e7ea981b52e0c42%26requestId%3D20261215093810402130774149%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0e7ea981b52e0c42&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682009034522686%26itemId%3D682009034539069%26vendorItemId%3D682009034522671&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682009034522686%26itemId%3D682009034539069%26vendorItemId%3D682009034522671%26traceid%3DV0-153-0e7ea981b52e0c42%26requestId%3D20261216093744173021125996%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
     },
     {
       "id": "319707110408198",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國  J-24火車基地 TP34731",
-      "img": "https://ads-partners.tw.coupang.com/image1/x6vDm7nMcX6dHA32x49TqaxRjY7lUfIYhwDFR-cV2FyB_LkMhmDDtsTImCNo_4VNgUWXd0ozRvXp69YnCPtFVVZVMAYFtMO6Pl9Kmg8DfijU-vllkuhJm3KiyQkRSor5e2sh68wVx9rOiQQcvbz-nNY1Mdf8H3urGugTzVlgw5j3A4ssqLQyFLPgTaEkJchFf2Ov7aoqdU1j_OHSGkjnz6fa0yzBeuM0l_hPgLPa_0JU8Ov50fooZbD7OUktqbFN8avgJAHNxuPkSt5o2Jiaqenl8kCfY4WV_5KrOnRoEgconKst4KgkoZiIk9wWmEBmrfqrGYOOuOf6tP4IoXwTIJFeDkE=",
+      "img": "https://ads-partners.tw.coupang.com/image1/HXjSZjnS4eF1WkQkHTu7r670LEN-I18VYeTlesbH95SO_FI944vOdor5naFOKNoyvBrYILYjX0ZdaaxaiPhvGitAsZxwkPVqQywpNLomI7BxthwHG79NquFFjISjbtLZR9CtOULTzR9nUeJJsOl8GPCFjX6QPhpjKRGmzSyofoijmu2xIAU7mzwcxVP5F439fvHqfyCqxF3qT8VTfuS6kawc76s1_JoYMALz6YKTuFWjllbieFnvFT3Gl5J38JDBfE4WCfkmB7_lU0jLVyGe9ooLLO43_b1c16_Nqf4QHCfYEiSAIynj_eYhrUzFRmDOwl3LpaDXc55BR-pINYCFL3d8AlE=",
       "price": 416,
       "orig": 495,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-4541b2fa561988ab&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D319707110408198%26itemId%3D319707110408199%26vendorItemId%3D319706149928973&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D319707110408198%26itemId%3D319707110408199%26vendorItemId%3D319706149928973%26traceid%3DV0-153-4541b2fa561988ab%26requestId%3D20261215093815709021123618%26token%3D31850C%257CGM%26pt%3D0%26slot%3D4&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-4541b2fa561988ab&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D319707110408198%26itemId%3D319707110408199%26vendorItemId%3D319706149928973&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D319707110408198%26itemId%3D319707110408199%26vendorItemId%3D319706149928973%26traceid%3DV0-153-4541b2fa561988ab%26requestId%3D20261216093749346084615745%26token%3D31850C%257CGM%26pt%3D0%26slot%3D4&vtm_channel=open_search"
     },
     {
-      "id": "682008078221342",
+      "id": "681991535886362",
       "type": "train",
       "series": "Plarail",
-      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-05 新合板橋 TP38102",
-      "img": "https://ads-partners.tw.coupang.com/image1/zNGreAefffPKcxsmzFL7UjsUZFdfJA8OzZIqXpbok-xfRActh6LpFKIv0TIS3o1ApCViMUyqbhpgi3VXJHNazosXMRm9KKCoqaHzfC8mkQTGoUo3r5DoWU3rO4ZeUhKpEpUwLCxcnyJveuaCOxdkx6SJdEDuvor3WPYqYDd_d78tETVVAkk8BE0Jt9PF9eqymWdYBEPxq3H2VgB7S2EuAVp1ozUl354mWhnMuNaj86g2xOzLCJpon4lbZk1bTPQmodkdVr_6EnGZ9tPBYDQKd_czGOr84-bDtlwhSmBMR9gYLOVAakreGpp7DU3zT-8q5YFhiW9k3bc-XiSdptcAOPmG",
-      "price": 271,
-      "orig": 295,
+      "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 J-31 自動小汽車轉盤 TP95680",
+      "img": "https://ads-partners.tw.coupang.com/image1/uImPzLoRJvRFQbVauCNwBwFj_16l4JefwKcoIn68_s4IPrr9npgUcHavAfB2tesAluLbu75QhU5QL6NCSm3GK8XMChsnmxkFy3oBM4DX3bQoH_XkwYEdW7PnJjBHNknZguAG0UuuCsWMyWw-1y8MiNy217-MgBrstnI2KVpRE-cnnqIBb1iIIS8Ccw7cYkBDnPs3yCQZzT21cjXvlYuh5nC-q1l1z3y-lXu2K8IISXlKr8hdM7j2XAu6XChs0sVhErTu2r0dbBE83siH3ya7yzCf2Ks4b0jKMQhh_Lo_x5SxBdAzKvmRE7lP7Ws4FCAx_jrucZviMx-65lPJH8wtwxNw4Q==",
+      "price": 556.0,
+      "orig": 695,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-affb574a80b005fd&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D682008078221342%26itemId%3D682008078336030%26vendorItemId%3D682008078221328&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D682008078221342%26itemId%3D682008078336030%26vendorItemId%3D682008078221328%26traceid%3DV0-153-affb574a80b005fd%26requestId%3D20261215093815709021123618%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-bee36149e808ae06&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535886362%26itemId%3D681991535902744%26vendorItemId%3D681991536001034&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535886362%26itemId%3D681991535902744%26vendorItemId%3D681991536001034%26traceid%3DV0-153-bee36149e808ae06%26requestId%3D20261216093749346084615745%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
+    },
+    {
+      "id": "474007627333638",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY PLARAIL 鐵道王國 R-04複線直軌",
+      "img": "https://ads-partners.tw.coupang.com/image1/60Ua0wC3QEG9IWCy646GWUI8WXUHZ0b7PQeF8MCzJIcRUVBg7ABEn6GgrRJSprW3yzJTR2GRw1xhdhnoXkmHuJ7AQKwAgjaToBaaTy4fOj6c99At34DpsR4Ls4THbEW37zBtdc4IXKqPsRetn4GBShezH2Uu2-3IFGRKitzyP3FpWipYu1UQgZOh_IjrG0MZyI5Rg_3xmtjN0BhzWN7eg-Zy8cTOnIBQeqURoB6k37_L9-Sm_E8tY5cdv3gkpoNzIsMiN9dQxiAA5rxYTFZyyXvfAA9xUfDueagjNETyZLD5SetIckyO07460bafvUfeX-jPrABD-qL9fTJkXucWgC2i",
+      "price": 227,
+      "orig": 250,
+      "source": "酷澎",
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-25d737cf3de2ecfc&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007627333638%26itemId%3D474007627300870%26vendorItemId%3D474007627300868&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007627333638%26itemId%3D474007627300870%26vendorItemId%3D474007627300868%26traceid%3DV0-153-25d737cf3de2ecfc%26requestId%3D20261216093751947021126032%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
     },
     {
       "id": "474007627333646",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 R-11 換道轉轍器 3歲以上",
-      "img": "https://ads-partners.tw.coupang.com/image1/JydUalCVNQYZbWL2J-RFdaoYL7og-Gxwu7yB2Ica8FXxBk9g3k-qdO6DPSWmJMeXoFEEYWAMZBZGLhexTQbH_q2vvEFh02reykgHSx9ONKuTO-x1wXUqbgol6UcGEio7PnA4to_vgmQ_bnXOJoH2LG91BUl1Uo-nZCOna7jIMGgezVRqzr-o9xTq24bJg39lmKPL5KBZE9XeDL__Wc-YzcgTcYdfl84r4rzOdgROxZRsaMuyceKq0kacLUhSvAI6fUNcWUk-WYHbsmb2JQMikYsy57LyvryTCwGLNojItnEhKvQEfk6Lj4xzQX0CBi55z9pEumcVm41TFA2gqhsfYdlo3m_l0-WViog57Q==",
+      "img": "https://ads-partners.tw.coupang.com/image1/O_lcZLRlQ1lyPZZkO6Lc1wB_Lv5HhOvQyhwTTGlad0xqCit3ZclRK963iEUSF5dBetFEEjY7D3QdfUe1M8SU56axxPstwjj4gaAyj7F3GcmUOhEhrsYfvxItoykXLJzuZ0xYbQkhp7w-3IGwdKmDFP1kDucoL6wNDI_f_z66PvDY4ikVKdkwtOf2WZe_Er1KRsOoxN7OjZTocrzube4yfNAoeG9AWGgmAdZD-3qZ_73LIdrJ7fYLZp9-TTvkiB5oUMsxsZg6G3Rs0coo45zrUcP8tqqZaum8jkX_kAEMazrPQFqD7g3wtfTlXYwdCKNntTteRqMucS0d-YTTX0wtdXDcwInsPYohMw_JdQ==",
       "price": 109,
       "orig": 120,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-991d27971eb748cc&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007627333646%26itemId%3D474007627350029%26vendorItemId%3D474007627333643&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007627333646%26itemId%3D474007627350029%26vendorItemId%3D474007627333643%26traceid%3DV0-153-991d27971eb748cc%26requestId%3D20261215093818375130774197%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-991d27971eb748cc&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D474007627333646%26itemId%3D474007627350029%26vendorItemId%3D474007627333643&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D474007627333646%26itemId%3D474007627350029%26vendorItemId%3D474007627333643%26traceid%3DV0-153-991d27971eb748cc%26requestId%3D20261216093751947021126032%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
     },
     {
       "id": "681991535902745",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 多美火車 R-17 橋墩直軌 TP94793",
-      "img": "https://ads-partners.tw.coupang.com/image1/Mjxj2J0J9SQLTZfHMkaN6mw9ksumwBkzleKbGY2v7IAfmBUpGQnHBWU1MKca6ANQNYvsX8nIAnza-8YcW_ea6jktE1MQM9VAro3fyq50t8PkNuGE9T_VMUJxhIxduBoA4PywdRcAbxFyh2PBQW4KcYkZ_x-oZcN_0zFGNWGnVJyCqi471sBVZC-4y5UmCfdwuwhOhIwjN_rjwGcWqhfNH2Lv3HvxD9pQmn2oy3kydzfQZzTOwsIOdYJYSDegGdDVCkdvftBZHZTfcVkyLefe_ORn1WlYMOWL5mZ2K_RCU-SUNyQTJgN7a9eCosiXuk8OXdBid01pxJ5-8rcSmXejiEbjZO8=",
-      "price": 200,
+      "img": "https://ads-partners.tw.coupang.com/image1/PgJVJq4Tko3u7qngPnCTmQqIyL5aWUxe5JmC50EUEtdBGrn8xFIQt3rGVjNm-UU4POt2cd4rpbn0J5hV729tuz3bdb48toz4be1rAkPihb0LYlqeUwnLLz8NKsrgu5LIX54Tq5GTqy8ilImRBD5j-dbDO7GyF_LdGT1L_duS5t8BCZUrXWzlGga7RcWztyraEltekDIp9LpZcAw7ie9qDLebE3fwq8w6UchMt7rlVfPI0zfixhZykPPiWcJOYEzc5ktJ5Gs5cQRYJSXnVA8d_HCwxNb_RKi8a2AVpVPwvdbfke57dDkMjUhw9_GAz73mLVNrV-frZOkLVsvw3Vfe2qcGVCI=",
+      "price": 212,
       "orig": 250,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-c110d39a2aa2dff8&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535902745%26itemId%3D681991535984667%26vendorItemId%3D681991536001035&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535902745%26itemId%3D681991535984667%26vendorItemId%3D681991536001035%26traceid%3DV0-153-c110d39a2aa2dff8%26requestId%3D20261215093818375130774197%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-c110d39a2aa2dff8&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681991535902745%26itemId%3D681991535984667%26vendorItemId%3D681991536001035&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681991535902745%26itemId%3D681991535984667%26vendorItemId%3D681991536001035%26traceid%3DV0-153-c110d39a2aa2dff8%26requestId%3D20261216093751947021126032%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
     },
     {
       "id": "488580560420866",
       "type": "train",
       "series": "Plarail",
       "name": "TAKARA TOMY PLARAIL 鐵道王國 ES-12 創意彩繪列車",
-      "img": "https://ads-partners.tw.coupang.com/image1/3QirrpvGHhX_qUg33ZiCsAfp77fZH3_Uo3J3XraPaHb5VqIbxHQFtuyhVadkAeFwj_bTzofezJvYglYAT4H1bVeq2YdB6UHtm0FMIrxNqoScP1A_FmkI3Bs95OoOL2aB6IYt6lkyjOUmR2JcsW67SzFd7vi0gz9OVNz4lH388nvW74c1s9O6VBDpfnHgeJx9TQAenbthVWCE3_Qr-GulAv5c7XpvYGOxGIe5-KmWqar3p2UQ4GnIFyZq8UuKEEUw2m3aE_wfCnDspevIVN2RGBlqcQTikp6MDz3npIhm7RSsZWUrsgr_b7fHmFGP8O_MMzEj_WotCW12rr_NpGS4KNKH9GmHqrwYw588",
+      "img": "https://ads-partners.tw.coupang.com/image1/rudDA5Ib6Hrg4dHCrlnWdwSmYJbJ5u0CLwtEFVdYC7tnwl1CwIqIg62v_3olPZI6Y48j20zRq-NkNySl6hXklbo_ODoiZxwg4foySY0RppHjvKDJQPNbrhSlCvV-1ALoWYPwBMnFl5Q2FzgsOTkdF8SGiPVi-m-BWUPuzGycmuyAgxwDyKYJPjbgY_Xg4gPW9TSO-btDv73ckge-Cv40g1UsOzg8xg0HO7tcKJF2qCfGvcS3KMa08i00rdnyULlwrD7KztvtTlMYG5UnUqOCFH3Y13xMEig3kEbik2gJpHbF6s4viTXfe6g4G6ffagduNqfG221exNEURhGITYFGz5l3bPpCXtkZTbQLu04=",
       "price": 505,
       "orig": 595,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-ce73bfc2689adc2c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D488580560420866%26itemId%3D488580560355330%26vendorItemId%3D488580560355328&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D488580560420866%26itemId%3D488580560355330%26vendorItemId%3D488580560355328%26traceid%3DV0-153-ce73bfc2689adc2c%26requestId%3D20261215093821023130774216%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-ce73bfc2689adc2c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D488580560420866%26itemId%3D488580560355330%26vendorItemId%3D488580560355328&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D488580560420866%26itemId%3D488580560355330%26vendorItemId%3D488580560355328%26traceid%3DV0-153-ce73bfc2689adc2c%26requestId%3D20261216093754472084615773%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
     },
     {
       "id": "725505342718005",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 亞洲限定 Lalamove 豐田 Hiace TM90259",
-      "img": "https://ads-partners.tw.coupang.com/image1/Ao3AuamlJDwAh5FIAlNnW4B9Vir2Z0Bh9KbCd54_Mss2lZhIZRD8-KKxyyqPNi_cmJt5x_ZrQDqZmcbkq__0C_U7Y3NcEE1UDLaaAk0eoECK4J2tcD_KHkp8ZN6i5ZxXhdWH-TY79Ls-BxGc0jpruyO95JTcfZj04Ap5GX3fmhv07cXCpBKH0Blp3jODVxWNvmoy2avRLuFxVUmVD3PVeSTjp0Ei49irNpXO_So25H7ZelRdd1HxaM85LCd7QhWQzTpKejcKRHRnIBtqO0WpfA0hsDnnV71A_OFSF5memH9_mcAyqf5OO7BSDdZ8Ue0UsSZ_i14YPztrarDbTb0oM1_bonye",
-      "price": 188,
+      "img": "https://ads-partners.tw.coupang.com/image1/3TAui1pFmaDUBMQw3XdEf5q-5H2jC3su2Qy9N3HSlwZouHWYdwvzsgBjLVa_R_8jRFgImUxlXhwMO6QRlBozJ47yBMOhzyROkLNRjvAC0a4gEfa3ipfmzCOro4iFE7gXJ4D5bmvdmRSPY68mt5dZplwUNjidEhseRt2Xx9RahrsZJO_0IeBz2eLw2lcT0m9TOQfuoDvpIg-eXm3NL-lGP3IaE50HnAE_3meSj01gPsx0UZ5071yQXW08bJUlIBgDLGoHtuGfsCzbAhyew7Zn3JPFZReMKNKYDaV21BQA477K6NZkwqVq03w6gQewSgFzRfQ4NWiR7KBgHAySEz8oi6v4ZQc=",
+      "price": 208.0,
       "orig": 250,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-f41372e0c975a4cf&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505342718005%26itemId%3D725505342816308%26vendorItemId%3D725505342717992&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505342718005%26itemId%3D725505342816308%26vendorItemId%3D725505342717992%26traceid%3DV0-153-f41372e0c975a4cf%26requestId%3D20261215093839239130774323%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-f41372e0c975a4cf&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505342718005%26itemId%3D725505342816308%26vendorItemId%3D725505342717992&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505342718005%26itemId%3D725505342816308%26vendorItemId%3D725505342717992%26traceid%3DV0-153-f41372e0c975a4cf%26requestId%3D20261216093812562153084920%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+    },
+    {
+      "id": "661365760835658",
+      "type": "car",
+      "series": "Tomica Premium",
+      "name": "TOMICA Premium 賽車 豐田 GR Supra au TOMS GT500 模型 TM95098 小型",
+      "img": "https://ads-partners.tw.coupang.com/image1/g6YcfewGfi92Zyrxg9W9NAy_HUmFh2EBIA4EofQNBy_uM0y6Hudql0T3OUD_34PhqVK1mJYAmSkDI44Vg3qmPTdVwtw4roi0ph1SY2dxNX2BaWZM3CIsPccRM7mPbVzXgmyKlz7p3MbGMgyFMtb2QdWwAcGnB-aWa95CAfgFm-waiknC-TBwYDarawAOpn16oorddj5ipsA-PZ9YKrdYBgGS0g3QHeB8aAJ-Z6PCxeZZc-6mcQ2jAONLIx8J2zKs0t_BGeJHDKQqqYU3VgfdVVxbr7bvWu56ZysOQ4W4Z-AZ1qSth9VADhxHON-YvVz7KGOfPn4mRWAYRj0SOVLMUT55BA==",
+      "price": 405.0,
+      "orig": 450,
+      "source": "酷澎",
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-b7261697b96fc03a&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D661365760835658%26itemId%3D682012893380619%26vendorItemId%3D682012889186393&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D661365760835658%26itemId%3D682012893380619%26vendorItemId%3D682012889186393%26traceid%3DV0-153-b7261697b96fc03a%26requestId%3D20261216093817811153084946%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
     },
     {
       "id": "606669864140842",
       "type": "car",
       "series": "Tomica Premium",
       "name": "TAKARA TOMY TOMICA Premium 載運車 日產 Fairlady Z Z31 TM98222",
-      "img": "https://ads-partners.tw.coupang.com/image1/OSLxl4mTObEwBXyPOZup9tKePbgFIdo-dMDvlgD2m1C2XvJzTWybWKtVJlKmFnAalMGhWAEU554vl1u0eV3X8pNLEjsnU1t0NxAEhyCl5GLmhRBcDcFfrPEfkmRqkxZzjPc-sOoAmDZTL8JCsMy_TbowWilMhZk2DV4Su4Dvf8lK6iih49XRW_ZbgXB6O2U5ET5zCaBTqVSKYS36-2nv3sqW-ftrxc4Pa227an0mWpP4O0U2Kr_fapNNzE8NOTd7VXoud9LiaK_GwXJXcxynQOlJv46Vjmw4k6YQKhwqhbCR1gUNH1GQ7uyAZNyn73rQetvtPVdAW3FBZTP6_qEdWe05gWmN",
-      "price": 528,
+      "img": "https://ads-partners.tw.coupang.com/image1/AddeEBGxcmyoaLkpAe8Ah7ZLjNNWAM77ImqZoLXAaDEG9UIfyq9x5jfffCL27dXdOE8_Zhc9SrHO4SMJP3hepZ218PU9d_YtD1Uf-OXUsBNCN0eUDC328j5nc1wlsARrfS0FG5Wnp24rt-rrE3SrlEHchG3cVhPBiZikkr8d_Qvx5BzFJ1Ok9tXSUEPmkMINAUwO5GkILSSHWJAeHxWBrfJJF_MBuqIBsGCxoNUHZsvte7Cy0fGhRLO4chErK4eygb4mwhwN3uJM7fs3FG6gpZGU4D2vKxImaGZQ7uFjrm1z4Z1i8yOHkA-JPYxVDeQyI6g3mqCWjRgXgPCItSJkwrWRLXc=",
+      "price": 528.0,
       "orig": 695,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-71c9caa7bd047368&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D606669864140842%26itemId%3D678771531071489%26vendorItemId%3D678771526746213&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D606669864140842%26itemId%3D678771531071489%26vendorItemId%3D678771526746213%26traceid%3DV0-153-71c9caa7bd047368%26requestId%3D20261215093844332021123787%26token%3D31850C%257CGM%26pt%3D0%26slot%3D3&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-71c9caa7bd047368&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D606669864140842%26itemId%3D678771531071489%26vendorItemId%3D678771526746213&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D606669864140842%26itemId%3D678771531071489%26vendorItemId%3D678771526746213%26traceid%3DV0-153-71c9caa7bd047368%26requestId%3D20261216093817811153084946%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
     },
     {
-      "id": "681701864751147",
+      "id": "725546241392697",
       "type": "car",
-      "series": "Tomica Premium",
-      "name": "TOMICA Premium 45 蓮花 Esprit TM94854",
-      "img": "https://ads-partners.tw.coupang.com/image1/M-poJCV5eKes_0trMx15LOvli3HgGC8ijS2OT_K3JKfiR6zLDItaZX5KK-fZE1txNaHXOmKPH3C9LPADZIRQC5VjR0tOBjfa-raBjgqFwKm72vv-TKFodtIZXJS69R-YyLcMEMHn6ZKBpQVVCtYRAjw3jZbCngcpBiMAAm33kwihE78RxkutO39_NBwgV4HaM8OMOHG92sspFImSw1E7uksJw6BE4tTNGgTHyxJQqrLQ-CX3YLm_E7fA4YqKkf4YWkz5TPVzxo55Oxk6tCJ8KTmppncwdU9gbGkfsmS-cOcJM_UfcZPUmBg0EZ1npNChy4k0heS1KT2sPt-OdM-12qt3vQ==",
-      "price": 224.0,
-      "orig": 280,
+      "series": "Tomica",
+      "name": "TOMICA Reborn 日產 Skyline GT-R BNR34 Online mall 限定 TM09763",
+      "img": "https://ads-partners.tw.coupang.com/image1/cGECylFCDQjpsQNecAJuPgvs90Io3b6k6DwbW3DwCN4Z9Rn4IO9k3kLtvJvBy65h3LnPMGFLQi9zgsZxdAykFAwDdDst5_4bUVddl9VdCzMCup19-9oWgJLpJI455YHrtDpCBxJhqvnVgxkmKwoGuA_FaSi_hBMACO_7sLEIrRXgJ3idevKP2F9L7KGwkIHaJFsUNNCQs6U_8cPJMN2QiXIWFPzrm5Um6g6idbbAmsor-aT4bClY22e67m-i3pqAyuCymLhQpkllL3_tDg8mqlej_YiRUYkq41cTwudZofr7erhMAYG4tlHWMxBYkg0XgnfZMeXFC5RDlJbZii7ZwQGubFU=",
+      "price": 265.0,
+      "orig": 295,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-cbc91e303f80a2b6&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D681701864751147%26itemId%3D681701864783914%26vendorItemId%3D681701864669206&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D681701864751147%26itemId%3D681701864783914%26vendorItemId%3D681701864669206%26traceid%3DV0-153-cbc91e303f80a2b6%26requestId%3D20261215093844332021123787%26token%3D31850C%257CGM%26pt%3D0%26slot%3D4&vtm_channel=open_search"
-    },
-    {
-      "id": "679114956488711",
-      "type": "car",
-      "series": "Tomica Premium",
-      "name": "TAKARA TOMY TOMICA Premium 頭文字D極速飄移展示座 TM08972 附AE86",
-      "img": "https://ads-partners.tw.coupang.com/image1/LvxWSPK6bO3IxrQsLmihX3Ki53fyp-FHkPUd2_ELxisnJ4jEX7-TS2oMZ0DA7KbxbIhwHkXKQw-KK0BVq4UV4FZQpNc0PlSaJ57vjsWQsCuOI3-kFyeOrNuXHRU_LKOfy7xpReZOpoJjeXXSd5JIbv1oO0V7WHCFuNBBCx-nCIfttU2Smg5TuHuwLTc3XqMZ60O0dol04RYTtbG78H6zfgk5lr6eeo8jgV9-7COoYvTw1PE79gpws643rf3Id3hX9Lyx0ktFsPF8kYdB2kyxckdsVUax43RBsP0kKeWFYvPkAAQsouAcIc4_v-VuZmRugpdR4Vwzbll6eF2CbptIU0WLgA==",
-      "price": 1243.0,
-      "orig": 1995,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-bdac3b2ee60e451c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D679114956488711%26itemId%3D679114956390408%26vendorItemId%3D679114952163407&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D679114956488711%26itemId%3D679114956390408%26vendorItemId%3D679114952163407%26traceid%3DV0-153-bdac3b2ee60e451c%26requestId%3D20261215093844332021123787%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-67d77262bdada24d&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725546241392697%26itemId%3D725546241474616%26vendorItemId%3D725546241376299&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725546241392697%26itemId%3D725546241474616%26vendorItemId%3D725546241376299%26traceid%3DV0-153-67d77262bdada24d%26requestId%3D20261216093817811153084946%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
     },
     {
       "id": "725505342849043",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA PRM 10週年 本田 NSX Type R online mall 限定 TM95918",
-      "img": "https://ads-partners.tw.coupang.com/image1/CeeWAo0HhhYDIJAbCee-1dcPbilVIa_wtqWlV03LJe_rTlQ7STUqPQamOdS26L02nCcubY4J1CVcnVkThtkqkzFn1GuZX8RCDiuNRDyxBiIWFSg-4ihzRfNz1kByCSqWjoEAavMpidl8PJm9uJ5kyQZER6Hkck658OEOquGlWSoZ0Y5ZStxM_wOZZWyXRJLNa-K-HRyk2AlzRu9ZyMTKlHGYn_RJf8HSyrtXshtpjwgYX113Ek-GxU5nsNzArb9y9eHmrsqcbG6miVRZ3LTI975NqLoGNLxHzB6qIAcvInSEguRqgNjKwgp3dRNWcM8-7YmIxONggdd126vmd_z3-jPtmTA=",
-      "price": 225,
+      "img": "https://ads-partners.tw.coupang.com/image1/aQOvkvlHNODovYjbaejy-EquO0N9GDeGtYnxQJfXSwB6GT33TOaFTeccRSzKt70U851ZBpzc7QBc1Dx-mp-B_FPXw5ddh_jDCGHd_IApWIbFmDkUWpR2pjP_1t3d1I3cZSJ0iTdCSaRUeEr6ca9iXnwPhn7Ymiyiv8yx9d7B9rURm-kH4dc3Gnj-mxQPmI1z-yBjo0_zS8wFoZCYQDeI5faCLqCsaMzPgACd6Fz0EGUF6clRzigTjfz3aqD9B2oc7fmPESNT61WoaKItOQgYRfguy76SZwP8RuLidloZ0MJQX-K-uWo--se3CG3pr7Gegirh1659IZObNgetaBzSKWqYcQ==",
+      "price": 225.0,
       "orig": 250,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7728d499da6b6c51&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505342849043%26itemId%3D725505342734357%26vendorItemId%3D725505342717963&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505342849043%26itemId%3D725505342734357%26vendorItemId%3D725505342717963%26traceid%3DV0-153-7728d499da6b6c51%26requestId%3D20261215093844332021123787%26token%3D31850C%257CGM%26pt%3D0%26slot%3D8&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7728d499da6b6c51&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505342849043%26itemId%3D725505342734357%26vendorItemId%3D725505342717963&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505342849043%26itemId%3D725505342734357%26vendorItemId%3D725505342717963%26traceid%3DV0-153-7728d499da6b6c51%26requestId%3D20261216093817811153084946%26token%3D31850C%257CGM%26pt%3D0%26slot%3D8&vtm_channel=open_search"
     },
     {
       "id": "661351625949281",
       "type": "car",
       "series": "Dream Tomica",
       "name": "TAKARA TOMY DREAM TOMICA TUNES 小車盲盒 款式隨機 TM95736",
-      "img": "https://ads-partners.tw.coupang.com/image1/e43KT8wXTS--sjMSe5HI8seVTXbwMnmtBRAt7nMXrKsmj-5kiT_gxohGNzzHJtZVVrVRVWBsgRWId51wNpilcY0_cnAOnvJMe4-pxmPkPwknFyTuxl4vubrGKrgSS8oerSTwLPq3YTGTOM6LTrfBz7rug57Vv1diGQNS5JNEZeo_katQh6L3Wiuaa1NKPUT7xZ0MC2vvrwAyQ5dYwDA5JkTWNXzFWuShO6oa0PV5tre28u2fuTL5rep0oCyR4YDLoSddgliOxcmi04JQF2JXQ2gF_DVQy1U701E-wAGh2jT6G-UEzOqnXMEBOFR6j7_Z3m2cMHytbaiuRivzlK6PeYVwGg==",
+      "img": "https://ads-partners.tw.coupang.com/image1/KxKz_301C6gDPbzvK829ICDKLyJbsIv3K4kNjGEK9P7tujXGuRf_NrKFyZuuK2FTegCCiG4KsOtYjRRyyF37KIaiEOtHRs7tMaiUypOsryOIxKwasHnEbPa8c9tpI7f3C5PznlOcn2g8ZeYVM_W6xY2HsRq4Nkq9oG6fDqUyD7fLYbWxBVgqAc9HSblwFBGX933marVYSe20V7UASRWELS7Gkp2-WcwMxbwHXcx45HwDdWr-Z3GAAKLWHCenCnRy9KJRzwL2PwIzwVZBAXQIb1FgTeSZwl4Hg3ux9S15sYszSFsOycHG7oVCdig70C2gJWqNjIjyRiu5qF4ZNzG-v_yulw==",
       "price": 316.0,
       "orig": 350,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0050180c033ff68e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D661351625949281%26itemId%3D669672433106995%26vendorItemId%3D669672433041439&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D661351625949281%26itemId%3D669672433106995%26vendorItemId%3D669672433041439%26traceid%3DV0-153-0050180c033ff68e%26requestId%3D20261215093846928130774366%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0050180c033ff68e&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D661351625949281%26itemId%3D669672433106995%26vendorItemId%3D669672433041439&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D661351625949281%26itemId%3D669672433106995%26vendorItemId%3D669672433041439%26traceid%3DV0-153-0050180c033ff68e%26requestId%3D20261216093820393021126195%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
     },
     {
       "id": "321519360081920",
       "type": "car",
       "series": "Dream Tomica",
       "name": "TOMICA DREAM 巧虎跑車 TM49911",
-      "img": "https://ads-partners.tw.coupang.com/image1/UdrfnWvRGkQmGJmGUTV3kA6_Q9o0syNKQPoN0eUt7_Njw3ZXKFj28ENK41PyGuRgpoNyYoD25L-Yk12cCYG2jAVoqHvtIl_fsMge3iEJ9ufRfiWdWlNHhDgOitGiQv_rCw4lMHICUwsRzZbwLYBqWv_UaCkw38ay20pEbKtMuokxu237vk5gxeu4-sclL1JJMv0tY2YtqW7PEbY4LfL5p1V3Pois70JAb6kpmIwGQgxJwwKtCSAdA401-h2oLSE7VQVK9Orq-OSdgVsv3FpkTuew5UeSviR5MuAbiH_SkNw29mUXRrjCfMaFTgvN3LdNxLqHVv9uAnK3bMKpnau2rpivqw==",
-      "price": 189.0,
+      "img": "https://ads-partners.tw.coupang.com/image1/YMf_5DPJQh3OWJVeYAVDDZxbGy40RiwoDGBgfqTtZczsdUvx6phb9hAFYfiSm7oaz1YUD13jmkjr-TvEVREloeaAo6-p6rhCQ0VCKksFunU4hxzPKCrFhVov9D3t0-SqjwE1mZkUs5Uldir5zrT9oDItwbxQG1zS-4kFvUduKPrwFj591RobYwxDjtKfe_bTLnyRixqE1KvNZp7ABGAw5fs2wD2cLHvgDdiDx3NV7KWIVtGqAqxsQk128pzIDnlTQsny2bITZM_zROClFvqYHi2Q2A6mHhYyLrVLPw9p9LnGIlypG23zFQfiA0-q76tK-9GIIC1SRpRBMaUAJCUhQKEVLto=",
+      "price": 189,
       "orig": 195,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-e2b1023673cd9d70&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D321519360081920%26itemId%3D321519360098305%26vendorItemId%3D321519355936778&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D321519360081920%26itemId%3D321519360098305%26vendorItemId%3D321519355936778%26traceid%3DV0-153-e2b1023673cd9d70%26requestId%3D20261215093846928130774366%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
-    },
-    {
-      "id": "745507286450213",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA 歡樂時光 聲音小鎮 附小車 TW93873",
-      "img": "https://ads-partners.tw.coupang.com/image1/TIeR3iSkoXrqVnLCTAmN6k1x0odRdVtK1PagmArSu1aiqq3xwUQ9HEIQjXjL8qTcvQoPEpfdjKXn00zJg3Kpy4Yh9wG9PpOjthrptsxpnUXrWSakAMl7j5-dgBIIXCsIUFE4f6rRZpXxG2fqykMwoWuyD220jfp3uqCK1qodrdQ-pkLs8ZgtZERXbN-NL6vy_kz1hhmHmi5L032qhqVk4zaSoNO6lJ1ex_7SrYy_XnyRhqM_qzrYvBL-qBBNQStSyIh9t4TRzShukG9oy1Pr0sJ2vT9KkHDTao6zcPeBGigebyFENiUOXN6H5ZIsvxmF6KrCyKsannuoJO_YFwPBM_bVOF8=",
-      "price": 1249.0,
-      "orig": 1495,
-      "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-998dd47590abc2d6&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D745507286450213%26itemId%3D745507286466597%26vendorItemId%3D745507286433818&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D745507286450213%26itemId%3D745507286466597%26vendorItemId%3D745507286433818%26traceid%3DV0-153-998dd47590abc2d6%26requestId%3D20261215093852164130774399%26token%3D31850C%257CGM%26pt%3D0%26slot%3D10&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-e2b1023673cd9d70&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D321519360081920%26itemId%3D321519360098305%26vendorItemId%3D321519355936778&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D321519360081920%26itemId%3D321519360098305%26vendorItemId%3D321519355936778%26traceid%3DV0-153-e2b1023673cd9d70%26requestId%3D20261216093820393021126195%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
     },
     {
       "id": "713898424385572",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 警察車4件組 TM07808",
-      "img": "https://ads-partners.tw.coupang.com/image1/ajGyU0uQ2X_5RgUkao8XWO6ZnxnLa-z5W_Yu0tj-LWHCacsCaI8AAUBg3cb8pJqsqISFRUiEXNV-XPGTiYt-tkBjcmmtHnkyGkdJxZ6D5OMGbqh2cPugXsFu4gl6tWm7oIhVPHVwghs9PJxEtc2m_VXrT2-NMFdR3plikMnrZsvAM_kH-o3g-kehJViVIZ34oxUuAYmyXG5BTIrCX4J3GY_FakbNemd03VPvtDHVo9BLzFLvj_ta4nZe3ZtalFLSdjipriBc7pN8ve7J7wAnJExdFP5iAYMIGOu3tRyLrT2cTqXKNHhWJCjCTEWLhfaPB4Lawcspt_RYzc50jBZ78xZZ0dal",
-      "price": 667.0,
+      "img": "https://ads-partners.tw.coupang.com/image1/lF-kEN8giJVtqII3lM7bPIhR6d6Ub0pd7tU-mvtl8VFrB8oCqb3gx0qNs4G68E_Vk5noMbK9OMCvKy1EgHLMkLpLu9pmUJ4ccirPQlyq0i1tiROekk187j501q-nSlMPQ9oecdoRxtVU7dRi24g3OWIPIOjHFdtx3_mR6ybp6N3yYEEpGLiYbpY15brYp7w-SmtjmTtlho5u3BjglrSdl8ayqRLXkEjaSsHW_lEK-kJ0_Sovx9c92U1Zp5AJkHaWBrDdkItnbJ-0h95QwrBLhPKTZzpb3HGZ6V0pluLInov7H4ZMXEVZl0EsOQGxlYz8OnSXR1BqvGUSRzCRjrUP5T8PazE=",
+      "price": 661.0,
       "orig": 795,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-593ab471ad439eda&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D713898424385572%26itemId%3D713898424418342%26vendorItemId%3D713898424303641&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D713898424385572%26itemId%3D713898424418342%26vendorItemId%3D713898424303641%26traceid%3DV0-153-593ab471ad439eda%26requestId%3D20261215093857391019464400%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-593ab471ad439eda&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D713898424385572%26itemId%3D713898424418342%26vendorItemId%3D713898424303641&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D713898424385572%26itemId%3D713898424418342%26vendorItemId%3D713898424303641%26traceid%3DV0-153-593ab471ad439eda%26requestId%3D20261216093830973153085016%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
     },
     {
       "id": "686764284854349",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 巴士 TW99099",
-      "img": "https://ads-partners.tw.coupang.com/image1/Q_ODhzA6M9SL6ohuQwDPbaofbVyGV7xLU3jb-C7OMsGzvVYGrSyERsvuShg0FUQOpU9gx4rCZ2J_jGoamb31UBuR_b8WvsCqCTC0XOQSjiuFLTAj0nZaEiRmSDyVxHpNuDo29C5jMCoHKlx50y83aP_oXFUzcyYsZ8TZw6oKRXf-DHHbPDUTf0jaPDpnO__AACFLGZ5QAG4jR1zLfnQG5iNijhtcxI-e1zYilL3-Yvzgp_dD0YX0SOlvu5lt71yrW-LWzdy3EJIt4ucwr3atNURiK3wPpnRJFw9ae9oXU0q0S66aOC57D6LzuSYnnnKOQoaF76wKZsfp-Dj7GaV4O_hMfpZV",
+      "img": "https://ads-partners.tw.coupang.com/image1/jzSXBZY6fPWmk2SHj8UEkJrpEfw1CbCj0Tc3B9graKqLPPaOL-eKkNkPOse6lMEy7EFS6iuxj2p0A-rPArvrjZ_J1Up2bGUYg0bs9cevuqEw259l78YsGsQ-yslzDthls5wah9f7_5-6L1pNVqEhV1dzOGxt9nvtLgVDxr2fOgsg3pTaKw0f-7aIJJiaIRpZnhJrh4pgvfXOpcAC1ixWzF3jWmiE0jeZGc5qsQeutlXUa-tpCC292mV4LbyzPDpbvwV34s71FqYW7KSBjVeIF6xYdt9mAcA8QRKUArq3zZ9zjd2etwnifQoLJPKBmF3U3ZUfD1htRZYV-GTIyc1y8gvuGpE=",
       "price": 335.0,
       "orig": 395,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-dac6c9160184bba7&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D686764284854349%26itemId%3D686764284756043%26vendorItemId%3D686764284837947&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D686764284854349%26itemId%3D686764284756043%26vendorItemId%3D686764284837947%26traceid%3DV0-153-dac6c9160184bba7%26requestId%3D20261215093902660130774458%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-dac6c9160184bba7&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D686764284854349%26itemId%3D686764284756043%26vendorItemId%3D686764284837947&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D686764284854349%26itemId%3D686764284756043%26vendorItemId%3D686764284837947%26traceid%3DV0-153-dac6c9160184bba7%26requestId%3D20261216093836223021126276%26token%3D31850C%257CGM%26pt%3D0%26slot%3D6&vtm_channel=open_search"
     },
     {
       "id": "725505351221262",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 電動車庫 無附車 TM08884",
-      "img": "https://ads-partners.tw.coupang.com/image1/BdPdG4ORoB0i-eyFBeDBnxP_Hr3bjKNZdpCT0Xq5mO7WXQONGckZY2sNQ3OIyqCvpn8cd7NOpb7Wz_73l0Z6Gv6hczK0P2P-mxgYqITwuzi6ph03QCNUqFbMTTf0nzZKOXeT1YNjOBVvMAUD80IS9eELz52vhH2G933-MCBZPYG9-jm2skHMSZvpqs6if2sBLLhDDj9teXlUIX-LOBphbmAYesN8B2feJ6RqfwPg_-rB8iR3XUj-jPrBvYg9vhUm2a_XEyrG4ensIF51UMi-dL3GZC4CFIQ0VWC76hko2akkpWdqMfCGdvfPl-Hl5TXUSzyy3Uy83ueV-Wts2lyHSv-QV8FXwA==",
-      "price": 1525,
+      "img": "https://ads-partners.tw.coupang.com/image1/WoAvKcq9koOlijDwWrv8jI_Og-DRMzkQHEWWqpZpzHVGIS3NAKkMGXMPD98ElGilee0cOCTiAspzEn-PLLeuPfYKJE0CC2ft3pI1KHwXty-3YXi8m3pv9Kdhb0T0AcPR1bRHR0m9afrU-hsLl2iKYNW99K7G-j6dA4Msudlv9OiPNMYuHy_HSRUG5VLDqqPrcKR6qA7ZUL9aBT4vevJfZKVmMcE7hepxCiE8BNVxGc1KKN0NGmZ6fi9yeN6Bk_SAFZPbFgySJkaUgykA7ZUGo4MHhfT14fNxSS8p_K1KOut-onhTtQag-50zLK_Ql09iTeVyRdfWtfn160sjbBwjus32QlY9",
+      "price": 1579,
       "orig": 1795,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-d98339b058f74456&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505351221262%26itemId%3D725505351106575%26vendorItemId%3D725505351221251&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505351221262%26itemId%3D725505351106575%26vendorItemId%3D725505351221251%26traceid%3DV0-153-d98339b058f74456%26requestId%3D20261215093907759019464459%26token%3D31850C%257CGM%26pt%3D0%26slot%3D10&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-d98339b058f74456&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D725505351221262%26itemId%3D725505351106575%26vendorItemId%3D725505351221251&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D725505351221262%26itemId%3D725505351106575%26vendorItemId%3D725505351221251%26traceid%3DV0-153-d98339b058f74456%26requestId%3D20261216093841417021126308%26token%3D31850C%257CGM%26pt%3D0%26slot%3D8&vtm_channel=open_search"
+    },
+    {
+      "id": "739366963920932",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA 聖誕驚喜月曆 2026 TW18912",
+      "img": "https://ads-partners.tw.coupang.com/image1/53mp2pU7Fd5VMTiy599MeCuxzrUJdaZ81aP8TcdsTeUUPRtMCXytf5Pss6lnfTU6uE1g55bQddRUEb1iIvoAj-6SldPyPn8jJIm5j-glEB_zRSQbv1tdFOIGB1_4zidLQP7F9s4kaGfYbp7KBQRiro8U7q1N3ACx9dzacv3GakiaEFmzP8YpivsHFxcNi-oE1SfaA3Kur0QoXFm6-7heREupaOrOuSm5IH9G5rYkdFP8o251uatvrMpWtTaWLkOMFidfCGxHxTba7YaTgWGB_iMbRTh3YCHszwINSpG6jJBIt900vKMi3xgm1B4fMPyteqWOS0BEzq4efVpd0qaIXyFswg==",
+      "price": 1249.0,
+      "orig": 1495,
+      "source": "酷澎",
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-74d6f542f6a3ab10&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D739366963920932%26itemId%3D739366963904547%26vendorItemId%3D739366963888155&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D739366963920932%26itemId%3D739366963904547%26vendorItemId%3D739366963888155%26traceid%3DV0-153-74d6f542f6a3ab10%26requestId%3D20261216093843982021126328%26token%3D31850C%257CGM%26pt%3D0%26slot%3D1&vtm_channel=open_search"
     },
     {
       "id": "313902961246208",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 露營車組 TM21732",
-      "img": "https://ads-partners.tw.coupang.com/image1/Cra4qAUb3Gt_e3dtCmHRwYoftU3x9B5klDj-kqyPyJjMAkR3hMqMBsMIsTgmOOio6oPf50rSayMiJfQXAQEzrC5lBF-1agI2hEU7ZD5NfoIZleYcmEki8rQxBDvnMk4OgJjTnzGRLd0C-FkNK9OqyeNSjOZgoygPcY23HH9AHnLOus3wLST5-JlNPatj6cswHic5MxFc7jXK3eskR7StY7OKwAG4iQKgXKwb4xn5bs4h2B8LBYzefM0HvxC-xmUPWVhujZ8JwO0jVz4CauFg-cQYbgcA9eKFtIe594EyB41Ie9k1hyx3mcJ1uJZUqSRCbHjtKS7dymWVJoAy1DLc6Nw5",
+      "img": "https://ads-partners.tw.coupang.com/image1/ggr6HckyU2CvAWGOggCuM4-ONTceDrVRgmNES1fEBuPw0yGIkZdcGjgTOLdWnDYiRn6p6PfjbefNwKdskciueo36sOjHyv1lPfk2Yk3Ksw-AqK8-3xM_nNaxDkN1SGcOvpGmHmmrEjJ7QRmkRAdcB73C7v5UeitJwtI6t92T2LzBu7NiNdMBoK_8K4yMkUdarP-ASL4az6cIQSaqNX95kXHLQjLiuRoINwajiY7bWTHRbgRzo51pVC5ANs5v5Wn8W4gY04pvRRdwxyr7f2zM4fHpuTs5xr45ncTYk8oxETPQIUcZ6ef3cfPEyniYVtHAnWh-lbdsOyWI5p20Q_UeUCF5",
       "price": 474,
       "orig": 695,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7f6f25b8bc15119c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D313902961246208%26itemId%3D313903904948237%26vendorItemId%3D313903904948234&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D313902961246208%26itemId%3D313903904948237%26vendorItemId%3D313903904948234%26traceid%3DV0-153-7f6f25b8bc15119c%26requestId%3D20261215093910423019464469%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-7f6f25b8bc15119c&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D313902961246208%26itemId%3D313903904948237%26vendorItemId%3D313903904948234&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D313902961246208%26itemId%3D313903904948237%26vendorItemId%3D313903904948234%26traceid%3DV0-153-7f6f25b8bc15119c%26requestId%3D20261216093843982021126328%26token%3D31850C%257CGM%26pt%3D0%26slot%3D2&vtm_channel=open_search"
     },
     {
       "id": "606668710641666",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 食物餐車車組 3歲以上適用 TM17651",
-      "img": "https://ads-partners.tw.coupang.com/image1/ee_FJ9c3oLN4tyFAeXfzxO1A5gjuQ50QQUbJ_qcayH3uwo77zXJrSS4tWWfzzLkuoU7MN4FSI4c8SHzVIZobL9D6qWoAXv8tTQHCXNv4eNBtKpMWiFl3g5q7JGP3tDPcLYPQcCJ1bFNDnCtrtSczeUbT_CSwy7TX4caIHequl8DCptybi3OKt-O6YwC6f4ye8b2TdNqWH9gw3W9F5b7Frf9W2qnuxJgM4Xifsfns9AQ-56WDSqX-WEDDm4M8vQlJKTd0C6mMv-1tYpW-p3rP9hnunClvxd02_pX4aMyvg-UxRF_ThjoyjkYAxKNp9urCUCJwrV7auZ74GnJlmgHt3jHTMzW_",
+      "img": "https://ads-partners.tw.coupang.com/image1/pxlAcS6j_inZtrqDpxK9OlxTJ6oD6wPMvFxDEhA7SoK1x7j09bBg0pm3qT_Tw8xH-Hcy4wyaX7XGZYvJ2U-TDyb2KutvJQzW7JfbGvcGCK7QM0b4BlJ98t-ZcLcc0wMKLyqqbb7waXOMVjpN3kXNiYZXe45r1VN3n7dDzSKqOM70M5XmC8UEs0-ukkTb0vANMY7ihXuLJdPJkUGcSowkviAGK1yYi0pln8kq2XLLZ4PMMijzaH5i8fH1EZYNPyxzESWbAGV5WPz4613go2lg6ZyQMnvCI1AX2zKFYeTycCFp27HAGSvH6zNpbQwb1BdIoG2YflO-XfGU0i_8iKYYfw11rh6rYA==",
       "price": 550.0,
       "orig": 695,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-30fe6293942de851&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272%26traceid%3DV0-153-30fe6293942de851%26requestId%3D20261215093910423019464469%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-30fe6293942de851&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272%26traceid%3DV0-153-30fe6293942de851%26requestId%3D20261216093843982021126328%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
     },
     {
       "id": "726688040075276",
       "type": "car",
       "series": "Tomica",
       "name": "TOMICA 回到未來40週年套組 3台祖 TM98241",
-      "img": "https://ads-partners.tw.coupang.com/image1/SQJ2E1g3-EJDPVMzSeW0iDEC3fm_R4SYwJfV3r_a-LCPnxyHtiw9rInfLwdpvlTuTjYUGuWZB55L-37eLUODU83UukP08GnqTgNUiS1G7eA_rxOWgFuRGAedCGW9rD7kEGQmIFJTmhuyvJmBIxBQLe7LwhCFRhPOBq_m6fxeF-VAbFjKKs24Jc6ikLl4OEcjVHaiSJNOoZDI0_vQBa877iQ20WM3MqSs6H4je7WR4CpQaCfzKpIo9xaH4Nki06xd1QuqK58QhH5j7uPh8ouMyZUvLjs5L0qHZX_HqOVhhHxrxC9oVfD-83sk9omEXZAZehXJiEpzpCfyeENSbRkDCHTDCQ==",
-      "price": 895.0,
+      "img": "https://ads-partners.tw.coupang.com/image1/ev1eXnU01zdZ0PnZeimIUKUUELDO5PUmexaEqhfczbauO0fdq1HEO6f3GmzYvKtzA9O94TVV7hWm3nuZJcUnTVr-lhvKKzsDCwlfZqGiKPJSo9hGEVjuBHQH3XtCjB1XA3VxA1zhZTlnF2KX6fhyQIJ3zzLL5ZlOPCwzo-w4-5NkZOVyThygPgToi0uGJdAUpP33y45myryt8438e5dnPQSbff0qjTCxyXOKvRmVB1armsBw2q7pHgY8epHX1juLcr4CDomcYiwd-bfq12PlDozxasrfrF5I0fA8En-QaqZNMymnmSicwHrecM7bhW_p3flxFg49evZB-n6zvk2GoiE3x00=",
+      "price": 898.0,
       "orig": 995,
       "source": "酷澎",
-      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0782e0c9d573bf55&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034%26traceid%3DV0-153-0782e0c9d573bf55%26requestId%3D20261215093910423019464469%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
+      "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0782e0c9d573bf55&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034%26traceid%3DV0-153-0782e0c9d573bf55%26requestId%3D20261216093843982021126328%26token%3D31850C%257CGM%26pt%3D0%26slot%3D9&vtm_channel=open_search"
+    },
+    {
+      "id": "DEAS1V-A900HJCFP",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
+      "price": 681,
+      "orig": 695,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
     }
   ],
   "promos": []
