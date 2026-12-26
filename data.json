@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-26T09:11:07+08:00",
+  "updated": "2026-12-26T10:05:06+08:00",
   "items": [
+    {
+      "id": "DEAS1V-A900HJCFP",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
+      "price": 681,
+      "orig": 695,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
+    },
+    {
+      "id": "DEAS1V-A900HHQ66",
+      "type": "train",
+      "series": "Plarail Real Class",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL REAL CLASS 201系火車(橘)",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HHQ66/000001_1716257335.jpg",
+      "price": 2155,
+      "orig": 2199,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HHQ66"
+    },
     {
       "id": "tm08972",
       "type": "car",
@@ -836,17 +858,6 @@
       "orig": 995,
       "source": "酷澎",
       "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-0782e0c9d573bf55&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D726688040075276%26itemId%3D726688039976972%26vendorItemId%3D726688040108034%26traceid%3DV0-153-0782e0c9d573bf55%26requestId%3D20261226094433185033684098%26token%3D31850C%257CGM%26pt%3D0%26slot%3D7&vtm_channel=open_search"
-    },
-    {
-      "id": "DEAS1V-A900HJCFP",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
-      "price": 681,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
     }
   ],
   "promos": []
