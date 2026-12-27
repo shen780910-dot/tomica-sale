@@ -1,27 +1,16 @@
 {
-  "updated": "2026-12-27T00:05:06+08:00",
+  "updated": "2026-12-27T09:05:06+08:00",
   "items": [
     {
-      "id": "DEAS1I-A900H40U4",
-      "type": "car",
-      "series": "Tomica",
-      "name": "TOMICA TAKARA TOMY 多美小汽車  #102 豐田 Yaris Cross GR",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1IA900H40U4/000001_1706261318.jpg",
-      "price": 240,
-      "orig": 245,
+      "id": "DEAS1V-A900HHQ66",
+      "type": "train",
+      "series": "Plarail Real Class",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL REAL CLASS 201系火車(橘)",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HHQ66/000001_1716257335.jpg",
+      "price": 2155,
+      "orig": 2199,
       "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1I-A900H40U4"
-    },
-    {
-      "id": "DEAS1I-A900IDAG3",
-      "type": "car",
-      "series": "Tomica Premium",
-      "name": "TOMICA 多美小汽車 PRM系列 PREMIUM 日產 Skyline GTR ARTA",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1IA900IDAG3/000001_1739873464.jpg",
-      "price": 509,
-      "orig": 520,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1I-A900IDAG3"
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HHQ66"
     },
     {
       "id": "DEAS1V-A900HJCFP",
@@ -33,17 +22,6 @@
       "orig": 695,
       "source": "PChome",
       "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
-    },
-    {
-      "id": "DEAS1V-A900HHQ66",
-      "type": "train",
-      "series": "Plarail Real Class",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL REAL CLASS 201系火車(橘)",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HHQ66/000001_1716257335.jpg",
-      "price": 2155,
-      "orig": 2199,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HHQ66"
     },
     {
       "id": "tm08972",
