@@ -1,17 +1,6 @@
 {
-  "updated": "2026-12-28T00:05:02+08:00",
+  "updated": "2026-12-28T09:05:05+08:00",
   "items": [
-    {
-      "id": "DEAS1V-A900HJCFP",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
-      "price": 681,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
-    },
     {
       "id": "DEAS1V-A900HHQ66",
       "type": "train",
@@ -22,6 +11,17 @@
       "orig": 2199,
       "source": "PChome",
       "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HHQ66"
+    },
+    {
+      "id": "DEAS1V-A900HJCFP",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
+      "price": 681,
+      "orig": 695,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
     },
     {
       "id": "tm08972",
