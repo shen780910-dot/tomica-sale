@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-29T16:05:04+08:00",
+  "updated": "2026-12-29T17:05:06+08:00",
   "items": [
+    {
+      "id": "DEAS1I-A900I36BM",
+      "type": "car",
+      "series": "Tomica",
+      "name": "TOMICA 多美小汽車 TOMICA x 超人力霸王 UTR11 特力卡 (Multi type)",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1IA900I36BM/000001_1731997338.jpg",
+      "price": 323,
+      "orig": 330,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1I-A900I36BM"
+    },
     {
       "id": "DEAS1V-A900HJCFP",
       "type": "train",
