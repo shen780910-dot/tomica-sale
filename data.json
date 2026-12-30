@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-30T09:10:55+08:00",
+  "updated": "2026-12-30T10:05:06+08:00",
   "items": [
+    {
+      "id": "DEAS1V-A900HJCFP",
+      "type": "train",
+      "series": "Plarail",
+      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
+      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
+      "price": 681,
+      "orig": 695,
+      "source": "PChome",
+      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
+    },
     {
       "id": "tm08972",
       "type": "car",
@@ -770,17 +781,6 @@
       "orig": 695,
       "source": "酷澎",
       "url": "https://coupang.onelink.me/yowQ?pid=coupang_partners&c=AF0941827&is_retargeting=true&af_reengagement_window=7d&af_c_id=AF0941827&af_sub5=TWAFSDP&af_click_lookback=7d&af_sub4=V0-153-30fe6293942de851&deep_link_value=coupang%3A%2F%2Fproduct%3FpId%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272&af_r=https%3A%2F%2Flink.tw.coupang.com%2Fre2%2FTWAFSDP%3Flptag%3DAF0941827%26pageKey%3D606668710641666%26itemId%3D466768602546179%26vendorItemId%3D466768598368272%26traceid%3DV0-153-30fe6293942de851%26requestId%3D20261230093715323142165683%26token%3D31850C%257CGM%26pt%3D0%26slot%3D5&vtm_channel=open_search"
-    },
-    {
-      "id": "DEAS1V-A900HJCFP",
-      "type": "train",
-      "series": "Plarail",
-      "name": "TAKARA TOMY 多美列車 鐵道王國 PLARAIL ES Tabekko 動物水族館列車",
-      "img": "https://cs-a.ecimg.tw/items/DEAS1VA900HJCFP/000001_1717558345.jpg",
-      "price": 681,
-      "orig": 695,
-      "source": "PChome",
-      "url": "https://24h.pchome.com.tw/prod/DEAS1V-A900HJCFP"
     }
   ],
   "promos": []
